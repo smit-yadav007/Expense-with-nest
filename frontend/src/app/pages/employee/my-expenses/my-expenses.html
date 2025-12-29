@@ -1,0 +1,554 @@
+<div class="min-h-screen bg-linear-to-br from-gray-50 via-white to-gray-100 p-6">
+  <div class="max-w-7xl mx-auto">
+    <!-- Header Section -->
+    <div class="mb-8">
+      <div class="flex items-center justify-between">
+        <div>
+          <h1
+            class="text-3xl font-bold bg-linear-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent mb-2"
+          >
+            My Expenses
+          </h1>
+          <p class="text-gray-600">Track and manage your expense submissions</p>
+        </div>
+        <div class="flex items-center space-x-3">
+          <div
+            class="bg-white/80 backdrop-blur-sm rounded-xl px-4 py-2 shadow-sm border border-gray-200/50"
+          >
+            <p class="text-sm text-gray-500">Total Expenses</p>
+            <p class="text-xl font-bold text-gray-900">{{ expenses().length }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Filters Section -->
+    <div
+      class="bg-white/80 backdrop-blur-xl shadow-2xl rounded-2xl border border-gray-100/50 p-6 mb-6"
+    >
+      <div class="flex items-center mb-4">
+        <svg
+          class="w-5 h-5 mr-2 text-indigo-500"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"
+          ></path>
+        </svg>
+        <h2 class="text-lg font-semibold text-gray-900">Filters</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Search Bar -->
+        <div class="group">
+          <label class="block text-sm font-semibold text-gray-700 mb-2 flex items-center">
+            <svg
+              class="w-4 h-4 mr-2 text-indigo-500"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+              ></path>
+            </svg>
+            Search
+          </label>
+          <input
+            type="text"
+            [(ngModel)]="filters().search"
+            (ngModelChange)="onSearchChange()"
+            placeholder="Search expenses..."
+            class="w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+          />
+        </div>
+
+        <!-- Status Dropdown -->
+        <div class="group">
+          <label class="block text-sm font-semibold text-gray-700 mb-2 flex items-center">
+            <svg
+              class="w-4 h-4 mr-2 text-indigo-500"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+              ></path>
+            </svg>
+            Status
+          </label>
+          <select
+            [(ngModel)]="filters().status"
+            (ngModelChange)="onFilterChange()"
+            class="w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+          >
+            <option value="ALL">All</option>
+            <option value="DRAFT">Draft</option>
+            <option value="PENDING_MANAGER">Pending Manager</option>
+            <option value="APPROVED">Approved</option>
+            <option value="REJECTED">Rejected</option>
+            <option value="REIMBURSED">Reimbursed</option>
+          </select>
+        </div>
+
+        <!-- Start Date -->
+        <div class="group">
+          <label class="block text-sm font-semibold text-gray-700 mb-2 flex items-center">
+            <svg
+              class="w-4 h-4 mr-2 text-indigo-500"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+              ></path>
+            </svg>
+            Start Date
+          </label>
+          <input
+            type="date"
+            [(ngModel)]="filters().startDate"
+            (ngModelChange)="onDateChange()"
+            class="w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+          />
+        </div>
+
+        <!-- End Date -->
+        <div class="group">
+          <label class="block text-sm font-semibold text-gray-700 mb-2 flex items-center">
+            <svg
+              class="w-4 h-4 mr-2 text-indigo-500"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+              ></path>
+            </svg>
+            End Date
+          </label>
+          <input
+            type="date"
+            [(ngModel)]="filters().endDate"
+            (ngModelChange)="onDateChange()"
+            class="w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+          />
+        </div>
+      </div>
+
+      <!-- Reset Filters Button -->
+      <div class="mt-4">
+        <button
+          (click)="resetFilters()"
+          class="group px-6 py-2 bg-linear-to-r from-gray-500 to-gray-600 text-white rounded-xl hover:from-gray-600 hover:to-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-500 transition-all duration-200 transform hover:scale-105 hover:shadow-lg flex items-center"
+        >
+          <svg
+            class="w-4 h-4 mr-2 transition-transform duration-200 group-hover:rotate-180"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"
+            ></path>
+          </svg>
+          Reset Filters
+        </button>
+      </div>
+    </div>
+
+    <!-- Loading State -->
+    @if (loading()) {
+      <div
+        class="bg-white/80 backdrop-blur-xl rounded-2xl shadow-2xl border border-gray-100/50 p-12"
+      >
+        <div class="flex flex-col items-center justify-center">
+          <div class="relative">
+            <div
+              class="w-16 h-16 border-4 border-indigo-200 rounded-full animate-spin border-t-indigo-600"
+            ></div>
+            <div
+              class="absolute inset-0 w-16 h-16 border-4 border-purple-200 rounded-full animate-spin border-b-purple-600 animation-delay-150"
+            ></div>
+          </div>
+          <p class="mt-4 text-lg font-medium text-gray-700">Loading expenses...</p>
+          <p class="text-sm text-gray-500 mt-1">Please wait while we fetch your data</p>
+        </div>
+      </div>
+    }
+
+    <!-- Expenses Table -->
+    @if (!loading() && expenses().length > 0) {
+      <div
+        class="bg-white/80 backdrop-blur-xl shadow-2xl rounded-2xl border border-gray-100/50 overflow-hidden"
+      >
+        <div class="bg-linear-to-r from-indigo-500 to-purple-600 px-6 py-4">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+              <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
+                ></path>
+              </svg>
+              <h3 class="text-white font-semibold">Expense Records</h3>
+            </div>
+            <div class="text-white text-sm">{{ expenses().length }} expenses found</div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="min-w-full">
+            <thead class="bg-gray-50 border-b border-gray-200">
+              <tr>
+                <th
+                  class="px-6 py-4 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider"
+                >
+                  <div class="flex items-center">
+                    <svg
+                      class="w-4 h-4 mr-1 text-indigo-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14"
+                      ></path>
+                    </svg>
+                    Expense ID
+                  </div>
+                </th>
+                <th
+                  class="px-6 py-4 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider"
+                >
+                  <div class="flex items-center">
+                    <svg
+                      class="w-4 h-4 mr-1 text-indigo-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"
+                      ></path>
+                    </svg>
+                    Title
+                  </div>
+                </th>
+                <th
+                  class="px-6 py-4 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider"
+                >
+                  <div class="flex items-center">
+                    <svg
+                      class="w-4 h-4 mr-1 text-indigo-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                      ></path>
+                    </svg>
+                    Amount
+                  </div>
+                </th>
+                <th
+                  class="px-6 py-4 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider"
+                >
+                  <div class="flex items-center">
+                    <svg
+                      class="w-4 h-4 mr-1 text-indigo-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"
+                      ></path>
+                    </svg>
+                    Category
+                  </div>
+                </th>
+                <th
+                  class="px-6 py-4 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider"
+                >
+                  <div class="flex items-center">
+                    <svg
+                      class="w-4 h-4 mr-1 text-indigo-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                      ></path>
+                    </svg>
+                    Status
+                  </div>
+                </th>
+                <th
+                  class="px-6 py-4 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider"
+                >
+                  <div class="flex items-center">
+                    <svg
+                      class="w-4 h-4 mr-1 text-indigo-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                      ></path>
+                    </svg>
+                    Date
+                  </div>
+                </th>
+                <th
+                  class="px-6 py-4 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider"
+                >
+                  <div class="flex items-center">
+                    <svg
+                      class="w-4 h-4 mr-1 text-indigo-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                      ></path>
+                    </svg>
+                    Action
+                  </div>
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100">
+              @for (expense of expenses(); track expense._id) {
+                <tr class="hover:bg-gray-50 transition-colors duration-150">
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div
+                        class="w-8 h-8 bg-indigo-100 rounded-lg flex items-center justify-center mr-3"
+                      >
+                        <span class="text-xs font-semibold text-indigo-600">{{
+                          expense.expenseId.slice(-3)
+                        }}</span>
+                      </div>
+                      <span class="text-sm font-medium text-gray-900">{{ expense.expenseId }}</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="text-sm font-medium text-gray-900">{{ expense.title }}</div>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="flex items-center">
+                      <span class="text-lg font-bold text-gray-900">{{ expense.currency }}</span>
+                      <span class="text-lg font-bold text-indigo-600 ml-1">{{
+                        expense.amount.toFixed(2)
+                      }}</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4">
+                    <span
+                      class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-purple-100 text-purple-800"
+                    >
+                      {{ expense.category }}
+                    </span>
+                  </td>
+                  <td class="px-6 py-4">
+                    <app-status-badge [status]="expense.status"></app-status-badge>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="text-sm text-gray-600">
+                      {{ expense.expenseDate | date: 'mediumDate' }}
+                    </div>
+                  </td>
+                  <td class="px-6 py-4">
+                    <button
+                      (click)="viewDetails(expense._id)"
+                      class="group inline-flex items-center px-4 py-2 bg-linear-to-r from-indigo-500 to-purple-600 text-white text-sm font-medium rounded-xl hover:from-indigo-600 hover:to-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-all duration-200 transform hover:scale-105 hover:shadow-lg"
+                    >
+                      <svg
+                        class="w-4 h-4 mr-2 transition-transform duration-200 group-hover:translate-x-1"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                        ></path>
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                        ></path>
+                      </svg>
+                      View
+                    </button>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    }
+
+    <!-- Empty State -->
+    @if (!loading() && expenses().length === 0) {
+      <div
+        class="bg-white/80 backdrop-blur-xl rounded-2xl shadow-2xl border border-gray-100/50 p-12"
+      >
+        <div class="text-center">
+          <div
+            class="inline-flex items-center justify-center w-20 h-20 bg-gray-100 rounded-full mb-4"
+          >
+            <svg
+              class="w-10 h-10 text-gray-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">No expenses found</h3>
+          <p class="text-gray-500 mb-6">Try adjusting your filters or submit your first expense</p>
+          <button
+            routerLink="/employee/submit"
+            (click)="navigateToSubmitExpense()"
+            class="inline-flex items-center px-6 py-3 bg-linear-to-r from-indigo-500 to-purple-600 text-white font-medium rounded-xl hover:from-indigo-600 hover:to-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-all duration-200 transform hover:scale-105 hover:shadow-lg"
+          >
+            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 4v16m8-8H4"
+              ></path>
+            </svg>
+            Submit New Expense
+          </button>
+        </div>
+      </div>
+    }
+
+    <!-- Pagination -->
+    @if (!loading() && expenses().length > 0) {
+      <div
+        class="bg-white/80 backdrop-blur-xl rounded-2xl shadow-2xl border border-gray-100/50 p-6 mt-6"
+      >
+        <div class="flex items-center justify-between">
+          <div class="text-sm text-gray-600">
+            Showing page <span class="font-semibold text-gray-900">{{ page() }}</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <button
+              (click)="prevPage()"
+              [disabled]="page() === 1"
+              class="group px-4 py-2 bg-linear-to-r from-gray-500 to-gray-600 text-white rounded-xl hover:from-gray-600 hover:to-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-500 disabled:from-gray-300 disabled:to-gray-400 disabled:cursor-not-allowed transition-all duration-200 transform hover:scale-105 hover:shadow-lg disabled:hover:scale-100 flex items-center"
+            >
+              <svg
+                class="w-4 h-4 mr-2 transition-transform duration-200 group-hover:-translate-x-1"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M15 19l-7-7 7-7"
+                ></path>
+              </svg>
+              Previous
+            </button>
+
+            <div class="flex items-center space-x-2">
+              <div
+                class="w-8 h-8 bg-indigo-600 text-white rounded-lg flex items-center justify-center text-sm font-semibold"
+              >
+                {{ page() }}
+              </div>
+            </div>
+
+            <button
+              (click)="nextPage()"
+              class="group px-4 py-2 bg-linear-to-r from-indigo-500 to-purple-600 text-white rounded-xl hover:from-indigo-600 hover:to-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-all duration-200 transform hover:scale-105 hover:shadow-lg flex items-center"
+            >
+              Next
+              <svg
+                class="w-4 h-4 ml-2 transition-transform duration-200 group-hover:translate-x-1"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 5l7 7-7 7"
+                ></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

@@ -1,0 +1,508 @@
+<div
+  class="min-h-screen flex items-center justify-center bg-linear-to-br from-green-50 via-emerald-50 to-teal-50 py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden"
+>
+  <!-- Animated background elements -->
+  <div class="absolute inset-0 overflow-hidden">
+    <div
+      class="absolute -top-40 -right-40 w-80 h-80 bg-green-200 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse"
+    ></div>
+    <div
+      class="absolute -bottom-40 -left-40 w-80 h-80 bg-emerald-200 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse animation-delay-2000"
+    ></div>
+    <div
+      class="absolute top-40 left-40 w-80 h-80 bg-teal-200 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-pulse animation-delay-4000"
+    ></div>
+  </div>
+
+  <div class="max-w-2xl w-full space-y-8 relative z-10">
+    <div
+      class="bg-white/80 backdrop-blur-lg shadow-2xl rounded-2xl p-8 border border-white/20 transform transition-all duration-500 hover:scale-[1.02] hover:shadow-3xl"
+    >
+      <div class="text-center">
+        <div
+          class="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-linear-to-r from-green-500 to-emerald-600 mb-6 transform transition-all duration-300 hover:scale-110 hover:rotate-12"
+        >
+          <svg
+            class="h-8 w-8 text-white transform transition-transform duration-300"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"
+            ></path>
+          </svg>
+        </div>
+        <h2
+          class="text-4xl font-bold bg-linear-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent mb-2"
+        >
+          Create Account
+        </h2>
+        <p class="text-gray-600 text-lg">Join our expense management system</p>
+      </div>
+
+      <form class="mt-8 space-y-6" (ngSubmit)="onSubmit()">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Left Column -->
+          <div class="space-y-5">
+            <div class="group">
+              <label
+                for="name"
+                class="block text-sm font-semibold text-gray-700 mb-2 transform transition-all duration-200 group-focus-within:text-green-600"
+                >Full Name</label
+              >
+              <div class="relative">
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  required
+                  class="mt-1 appearance-none relative block w-full px-4 py-4 border-2 border-gray-200 placeholder-gray-400 text-gray-900 rounded-xl focus:outline-none focus:ring-0 focus:border-green-500 focus:shadow-lg transform transition-all duration-200 group-hover:border-gray-300 bg-white/50 backdrop-blur-sm"
+                  placeholder="Enter your full name"
+                  [(ngModel)]="name"
+                />
+                <div
+                  class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none opacity-0 group-focus-within:opacity-100 transition-opacity duration-200"
+                >
+                  <svg
+                    class="h-5 w-5 text-green-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="group">
+              <label
+                for="department"
+                class="block text-sm font-semibold text-gray-700 mb-2 transform transition-all duration-200 group-focus-within:text-green-600"
+                >Department</label
+              >
+              <div class="relative">
+                <select
+                  id="department"
+                  name="department"
+                  required
+                  class="mt-1 appearance-none relative block w-full px-4 py-4 border-2 border-gray-200 placeholder-gray-400 text-gray-900 rounded-xl focus:outline-none focus:ring-0 focus:border-green-500 focus:shadow-lg transform transition-all duration-200 group-hover:border-gray-300 bg-white/50 backdrop-blur-sm"
+                  [(ngModel)]="department"
+                >
+                  <option value="">Select department</option>
+                  @for (dept of departmentOptions; track dept) {
+                    <option [value]="dept">{{ dept }}</option>
+                  }
+                </select>
+                <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
+                  <svg
+                    class="h-5 w-5 text-green-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M19 9l-7 7-7-7"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="group">
+              <label
+                for="role"
+                class="block text-sm font-semibold text-gray-700 mb-2 transform transition-all duration-200 group-focus-within:text-green-600"
+                >Role</label
+              >
+              <div class="relative">
+                <select
+                  id="role"
+                  name="role"
+                  required
+                  class="mt-1 appearance-none relative block w-full px-4 py-4 border-2 border-gray-200 placeholder-gray-400 text-gray-900 rounded-xl focus:outline-none focus:ring-0 focus:border-green-500 focus:shadow-lg transform transition-all duration-200 group-hover:border-gray-300 bg-white/50 backdrop-blur-sm"
+                  [(ngModel)]="role"
+                >
+                  <option value="EMPLOYEE">Employee</option>
+                  <option value="MANAGER">Manager</option>
+                  <option value="FINANCE">Finance</option>
+                  <option value="ADMIN">Admin</option>
+                </select>
+                <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
+                  <svg
+                    class="h-5 w-5 text-green-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M19 9l-7 7-7-7"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            @if (role === 'EMPLOYEE') {
+              <div class="group">
+                <label
+                  for="reportingManager"
+                  class="block text-sm font-semibold text-gray-700 mb-2 transform transition-all duration-200 group-focus-within:text-green-600"
+                  >Reporting Manager</label
+                >
+                <div class="relative">
+                  @if (isLoadingManagers) {
+                    <div
+                      class="mt-1 appearance-none relative w-full px-4 py-4 border-2 border-gray-200 text-gray-500 rounded-xl bg-white/50 backdrop-blur-sm flex items-center"
+                    >
+                      <svg
+                        class="animate-spin h-5 w-5 mr-2 text-green-500"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                      >
+                        <circle
+                          class="opacity-25"
+                          cx="12"
+                          cy="12"
+                          r="10"
+                          stroke="currentColor"
+                          stroke-width="4"
+                        ></circle>
+                        <path
+                          class="opacity-75"
+                          fill="currentColor"
+                          d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+                        ></path>
+                      </svg>
+                      Loading managers...
+                    </div>
+                  } @else {
+                    <select
+                      id="reportingManager"
+                      name="reportingManager"
+                      class="mt-1 appearance-none relative block w-full px-4 py-4 border-2 border-gray-200 placeholder-gray-400 text-gray-900 rounded-xl focus:outline-none focus:ring-0 focus:border-green-500 focus:shadow-lg transform transition-all duration-200 group-hover:border-gray-300 bg-white/50 backdrop-blur-sm"
+                      [(ngModel)]="reportingManager"
+                    >
+                      <option value="">Select a manager (optional)</option>
+                      @for (manager of managers; track manager._id) {
+                        <option [value]="manager._id">
+                          {{ manager.fullName }} ({{ manager.employeeId }})
+                        </option>
+                      }
+                    </select>
+                    <div
+                      class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none"
+                    >
+                      <svg
+                        class="h-5 w-5 text-green-500"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M19 9l-7 7-7-7"
+                        ></path>
+                      </svg>
+                    </div>
+                  }
+                </div>
+              </div>
+            }
+          </div>
+
+          <!-- Right Column -->
+          <div class="space-y-5">
+            <div class="group">
+              <label
+                for="email"
+                class="block text-sm font-semibold text-gray-700 mb-2 transform transition-all duration-200 group-focus-within:text-green-600"
+                >Email address</label
+              >
+              <div class="relative">
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  class="mt-1 appearance-none relative block w-full px-4 py-4 border-2 border-gray-200 placeholder-gray-400 text-gray-900 rounded-xl focus:outline-none focus:ring-0 focus:border-green-500 focus:shadow-lg transform transition-all duration-200 group-hover:border-gray-300 bg-white/50 backdrop-blur-sm"
+                  placeholder="Enter your email"
+                  [(ngModel)]="email"
+                />
+                <div
+                  class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none opacity-0 group-focus-within:opacity-100 transition-opacity duration-200"
+                >
+                  <svg
+                    class="h-5 w-5 text-green-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="group">
+              <label for="employeeId" class="block text-sm font-semibold text-gray-700 mb-2"
+                >Employee ID</label
+              >
+              <div class="relative">
+                <input
+                  id="employeeId"
+                  name="employeeId"
+                  type="text"
+                  readonly
+                  class="mt-1 appearance-none relative block w-full px-4 py-4 border-2 border-gray-200 bg-gray-100/50 text-gray-700 rounded-xl cursor-not-allowed"
+                  [(ngModel)]="employeeId"
+                />
+                <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
+                  <svg
+                    class="h-5 w-5 text-gray-400"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="group">
+              <label
+                for="password"
+                class="block text-sm font-semibold text-gray-700 mb-2 transform transition-all duration-200 group-focus-within:text-green-600"
+                >Password</label
+              >
+              <div class="relative">
+                <input
+                  id="password"
+                  name="password"
+                  [type]="showPassword ? 'text' : 'password'"
+                  required
+                  class="mt-1 appearance-none relative block w-full px-4 py-4 pr-12 border-2 border-gray-200 placeholder-gray-400 text-gray-900 rounded-xl focus:outline-none focus:ring-0 focus:border-green-500 focus:shadow-lg transform transition-all duration-200 group-hover:border-gray-300 bg-white/50 backdrop-blur-sm"
+                  placeholder="Create a password"
+                  [(ngModel)]="password"
+                />
+                <button
+                  type="button"
+                  class="absolute inset-y-0 right-0 flex items-center pr-3 transition-all duration-200 hover:scale-110"
+                  (click)="togglePasswordVisibility()"
+                  tabindex="-1"
+                >
+                  @if (showPassword) {
+                    <svg
+                      class="h-5 w-5 text-green-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"
+                      ></path>
+                    </svg>
+                  } @else {
+                    <svg
+                      class="h-5 w-5 text-green-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                      ></path>
+                    </svg>
+                  }
+                </button>
+              </div>
+            </div>
+
+            <div class="group">
+              <label
+                for="confirmPassword"
+                class="block text-sm font-semibold text-gray-700 mb-2 transform transition-all duration-200 group-focus-within:text-green-600"
+                >Confirm Password</label
+              >
+              <div class="relative">
+                <input
+                  id="confirmPassword"
+                  name="confirmPassword"
+                  [type]="showConfirmPassword ? 'text' : 'password'"
+                  required
+                  class="mt-1 appearance-none relative block w-full px-4 py-4 pr-12 border-2 border-gray-200 placeholder-gray-400 text-gray-900 rounded-xl focus:outline-none focus:ring-0 focus:border-green-500 focus:shadow-lg transform transition-all duration-200 group-hover:border-gray-300 bg-white/50 backdrop-blur-sm"
+                  placeholder="Confirm your password"
+                  [(ngModel)]="confirmPassword"
+                />
+                <button
+                  type="button"
+                  class="absolute inset-y-0 right-0 flex items-center pr-3 transition-all duration-200 hover:scale-110"
+                  (click)="toggleConfirmPasswordVisibility()"
+                  tabindex="-1"
+                >
+                  @if (showConfirmPassword) {
+                    <svg
+                      class="h-5 w-5 text-green-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"
+                      ></path>
+                    </svg>
+                  } @else {
+                    <svg
+                      class="h-5 w-5 text-green-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                      ></path>
+                    </svg>
+                  }
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        @if (errorMessage) {
+          <div
+            class="bg-red-50/80 backdrop-blur-sm border border-red-200 text-red-700 px-4 py-3 rounded-xl text-sm transform transition-all duration-300 animate-shake"
+          >
+            {{ errorMessage }}
+          </div>
+        }
+
+        <div class="space-y-4">
+          <div class="flex items-center">
+            <input
+              id="terms"
+              name="terms"
+              type="checkbox"
+              class="h-4 w-4 text-green-600 focus:ring-green-500 border-gray-300 rounded transition-all duration-200"
+            />
+            <label for="terms" class="ml-2 block text-sm text-gray-700"
+              >I agree to the Terms and Conditions</label
+            >
+          </div>
+
+          <button
+            type="submit"
+            [disabled]="isLoading"
+            class="group relative w-full flex justify-center py-4 px-4 border border-transparent text-base font-semibold rounded-xl text-white bg-linear-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 focus:outline-none focus:ring-0 focus:ring-offset-0 disabled:opacity-50 transform transition-all duration-300 hover:scale-[1.02] hover:shadow-xl disabled:hover:scale-100"
+          >
+            @if (isLoading) {
+              <svg
+                class="animate-spin -ml-1 mr-3 h-5 w-5 text-white"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+              >
+                <circle
+                  class="opacity-25"
+                  cx="12"
+                  cy="12"
+                  r="10"
+                  stroke="currentColor"
+                  stroke-width="4"
+                ></circle>
+                <path
+                  class="opacity-75"
+                  fill="currentColor"
+                  d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+                ></path>
+              </svg>
+              Creating account...
+            } @else {
+              Sign up
+            }
+          </button>
+        </div>
+
+        <div class="text-center pt-4 border-t border-gray-200">
+          <span class="text-gray-600">
+            Already have an account?
+            <a
+              routerLink="/login"
+              class="font-semibold text-transparent bg-linear-to-r from-green-600 to-emerald-600 bg-clip-text hover:from-green-500 hover:to-emerald-500 transition-all duration-200"
+            >
+              Sign in
+            </a>
+          </span>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<style>
+  @keyframes shake {
+    0%,
+    100% {
+      transform: translateX(0);
+    }
+    25% {
+      transform: translateX(-5px);
+    }
+    75% {
+      transform: translateX(5px);
+    }
+  }
+
+  .animate-shake {
+    animation: shake 0.5s ease-in-out;
+  }
+
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+</style>

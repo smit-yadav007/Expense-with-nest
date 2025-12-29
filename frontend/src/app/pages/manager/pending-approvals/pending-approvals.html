@@ -1,0 +1,459 @@
+<div class="min-h-screen bg-linear-to-br from-blue-50 via-white to-purple-50 p-6">
+  <!-- Header -->
+  <div class="mb-8 animate-fade-in">
+    <div class="flex items-center justify-between">
+      <div>
+        <h1
+          class="text-4xl font-bold bg-linear-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+        >
+          Pending Approvals & Clarifications
+        </h1>
+        <p class="mt-2 text-gray-600 text-lg">
+          Review expense submissions and clarification requests from your team
+        </p>
+      </div>
+      <div class="flex items-center space-x-2">
+        <div class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold">
+          {{ expenses().length }} Items
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Filters Section -->
+  <div
+    class="bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/20 p-6 mb-8 animate-slide-up hover:shadow-xl transition-all duration-300"
+  >
+    <div class="flex items-center justify-between mb-6">
+      <h2 class="text-xl font-semibold text-gray-900 flex items-center">
+        <svg
+          class="w-5 h-5 mr-2 text-blue-600"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"
+          />
+        </svg>
+        Filters
+      </h2>
+      <button
+        (click)="resetFilters()"
+        class="px-4 py-2 bg-linear-to-r from-gray-500 to-gray-600 text-white rounded-lg hover:from-gray-600 hover:to-gray-700 transition-all duration-200 transform hover:scale-105 shadow-md"
+      >
+        Reset Filters
+      </button>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="group">
+        <label
+          for="employee"
+          class="block text-sm font-semibold text-gray-700 mb-2 group-focus-within:text-blue-600 transition-colors"
+        >
+          Employee Name
+        </label>
+        <div class="relative">
+          <input
+            id="employee"
+            type="text"
+            [ngModel]="filters().employee"
+            (ngModelChange)="filters().employee = $event; onFilterChange()"
+            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 pl-10"
+            placeholder="Search employee..."
+          />
+          <svg
+            class="w-5 h-5 text-gray-400 absolute left-3 top-3.5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+            />
+          </svg>
+        </div>
+      </div>
+
+      <div class="group">
+        <label
+          for="category"
+          class="block text-sm font-semibold text-gray-700 mb-2 group-focus-within:text-blue-600 transition-colors"
+        >
+          Category
+        </label>
+        <div class="relative">
+          <select
+            id="category"
+            [ngModel]="filters().category"
+            (ngModelChange)="filters().category = $event; onFilterChange()"
+            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 appearance-none pl-10"
+          >
+            <option value="">All Categories</option>
+            @for (category of categories; track category) {
+              <option [value]="category">{{ category }}</option>
+            }
+          </select>
+          <svg
+            class="w-5 h-5 text-gray-400 absolute left-3 top-3.5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"
+            />
+          </svg>
+          <svg
+            class="w-5 h-5 text-gray-400 absolute right-3 top-3.5 pointer-events-none"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"
+            />
+          </svg>
+        </div>
+      </div>
+
+      <div class="group">
+        <label
+          for="startDate"
+          class="block text-sm font-semibold text-gray-700 mb-2 group-focus-within:text-blue-600 transition-colors"
+        >
+          Start Date
+        </label>
+        <div class="relative">
+          <input
+            id="startDate"
+            type="date"
+            [ngModel]="filters().startDate"
+            (ngModelChange)="filters().startDate = $event; onFilterChange()"
+            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 pl-10"
+          />
+          <svg
+            class="w-5 h-5 text-gray-400 absolute left-3 top-3.5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+            />
+          </svg>
+        </div>
+      </div>
+
+      <div class="group">
+        <label
+          for="endDate"
+          class="block text-sm font-semibold text-gray-700 mb-2 group-focus-within:text-blue-600 transition-colors"
+        >
+          End Date
+        </label>
+        <div class="relative">
+          <input
+            id="endDate"
+            type="date"
+            [ngModel]="filters().endDate"
+            (ngModelChange)="filters().endDate = $event; onFilterChange()"
+            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 pl-10"
+          />
+          <svg
+            class="w-5 h-5 text-gray-400 absolute left-3 top-3.5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+            />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading State -->
+  @if (loading()) {
+    <div class="text-center py-12">
+      <div class="inline-flex flex-col items-center">
+        <div class="relative">
+          <div
+            class="w-16 h-16 border-4 border-blue-200 rounded-full animate-spin border-t-blue-600"
+          ></div>
+          <div
+            class="absolute inset-0 w-16 h-16 border-4 border-purple-200 rounded-full animate-spin border-b-purple-600 animation-delay-150"
+          ></div>
+        </div>
+        <p class="mt-4 text-gray-600 font-medium animate-pulse">Loading pending items...</p>
+      </div>
+      <!-- Loading Skeleton Cards -->
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        @for (i of [1, 2, 3, 4, 5, 6]; track i) {
+          <div class="bg-white/60 backdrop-blur-sm rounded-2xl p-6 animate-pulse">
+            <div class="h-4 bg-gray-200 rounded w-3/4 mb-4"></div>
+            <div class="space-y-3">
+              <div class="h-3 bg-gray-200 rounded w-1/2"></div>
+              <div class="h-3 bg-gray-200 rounded w-2/3"></div>
+              <div class="h-3 bg-gray-200 rounded w-1/3"></div>
+            </div>
+            <div class="mt-4 h-10 bg-gray-200 rounded-xl"></div>
+          </div>
+        }
+      </div>
+    </div>
+  }
+
+  <!-- Expenses Grid -->
+  @if (!loading() && expenses().length > 0) {
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 animate-fade-in">
+      @for (expense of expenses(); track expense._id) {
+        <div
+          class="bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/20 p-6 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-slide-up group"
+        >
+          <!-- Card Header -->
+          <div class="flex items-start justify-between mb-4">
+            <div class="flex-1">
+              <div class="flex items-center mb-2">
+                <div
+                  class="w-10 h-10 bg-linear-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center text-white font-bold shadow-lg"
+                >
+                  {{ expense.employeeId.fullName.charAt(0).toUpperCase() }}
+                </div>
+                <div class="ml-3">
+                  <h3
+                    class="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors"
+                  >
+                    {{ expense.employeeId.fullName }}
+                  </h3>
+                  <p class="text-sm text-gray-500">{{ expense.employeeId.employeeId }}</p>
+                </div>
+              </div>
+              <!-- Status Badge -->
+              <div class="mt-2">
+                <span
+                  class="inline-flex items-center px-2 py-1 text-xs font-semibold rounded-full
+                  {{
+                    expense.status === 'CLARIFICATION_REQUESTED'
+                      ? 'bg-orange-100 text-orange-800 border border-orange-200 animate-pulse'
+                      : 'bg-blue-100 text-blue-800 border border-blue-200'
+                  }}"
+                >
+                  <svg class="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                    @if (expense.status === 'CLARIFICATION_REQUESTED') {
+                      <path
+                        fill-rule="evenodd"
+                        d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z"
+                        clip-rule="evenodd"
+                      />
+                    } @else {
+                      <path
+                        fill-rule="evenodd"
+                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                        clip-rule="evenodd"
+                      />
+                    }
+                  </svg>
+                  {{
+                    expense.status === 'CLARIFICATION_REQUESTED'
+                      ? 'Clarification Needed'
+                      : 'Pending Approval'
+                  }}
+                </span>
+              </div>
+            </div>
+            @let days = getDaysPending(expense.createdAt);
+            <div class="flex flex-col items-end">
+              <span
+                class="inline-flex px-3 py-1 text-xs font-semibold rounded-full {{
+                  isOverdue(days)
+                    ? 'bg-red-100 text-red-800 animate-pulse border border-red-200'
+                    : 'bg-green-100 text-green-800 border border-green-200'
+                }} transition-all duration-300"
+              >
+                {{ days }} days
+              </span>
+              @if (isOverdue(days)) {
+                <span class="text-xs text-red-600 font-medium mt-1">Overdue</span>
+              }
+            </div>
+          </div>
+
+          <!-- Expense Details -->
+          <div class="space-y-3 mb-4">
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-gray-500">Expense ID</span>
+              <span
+                class="text-sm font-mono font-medium text-gray-900 bg-gray-100 px-2 py-1 rounded"
+              >
+                {{ expense.expenseId }}
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-gray-500">Category</span>
+              <span
+                class="inline-flex items-center px-2 py-1 text-xs font-medium bg-blue-50 text-blue-800 rounded-lg border border-blue-100"
+              >
+                {{ expense.category }}
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-gray-500">Amount</span>
+              <span class="text-lg font-bold text-gray-900">
+                {{ formatAmount(expense.amount, expense.currency) }}
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-gray-500">Submitted</span>
+              <span class="text-sm text-gray-900">{{ formatDate(expense.createdAt) }}</span>
+            </div>
+          </div>
+
+          <!-- Action Button -->
+          <button
+            (click)="review(expense._id)"
+            class="w-full bg-linear-to-r from-blue-600 to-purple-600 text-white font-semibold py-3 px-4 rounded-xl hover:from-blue-700 hover:to-purple-700 transition-all duration-200 transform hover:scale-105 shadow-lg flex items-center justify-center group"
+          >
+            <svg
+              class="w-5 h-5 mr-2 group-hover:animate-bounce"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+              />
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+              />
+            </svg>
+            Review Expense
+          </button>
+        </div>
+      }
+    </div>
+  }
+
+  <!-- Pagination -->
+  @if (pagination().pages > 1) {
+    <div
+      class="mt-8 flex items-center justify-between bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/20 p-6 animate-slide-up"
+    >
+      <div class="text-sm text-gray-700">
+        <span class="font-medium"
+          >Showing {{ (page() - 1) * limit() + 1 }} to
+          {{ Math.min(page() * limit(), pagination().total) }}</span
+        >
+        <span class="text-gray-500"> of {{ pagination().total }} results</span>
+      </div>
+      <div class="flex items-center space-x-2">
+        <button
+          (click)="prevPage()"
+          [disabled]="page() === 1"
+          class="px-4 py-2 bg-white border border-gray-200 rounded-xl hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 flex items-center space-x-2 shadow-sm"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M15 19l-7-7 7-7"
+            />
+          </svg>
+          <span>Previous</span>
+        </button>
+
+        <div class="flex items-center space-x-1">
+          @for (pageNum of [page()]; track pageNum) {
+            <span
+              class="px-3 py-1 bg-linear-to-r from-blue-600 to-purple-600 text-white rounded-lg font-medium shadow-md"
+            >
+              {{ pageNum }}
+            </span>
+          }
+          <span class="px-3 py-1 text-gray-600">of {{ pagination().pages }}</span>
+        </div>
+
+        <button
+          (click)="nextPage()"
+          [disabled]="page() === pagination().pages"
+          class="px-4 py-2 bg-white border border-gray-200 rounded-xl hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 flex items-center space-x-2 shadow-sm"
+        >
+          <span>Next</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9 5l7 7-7 7"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+  }
+
+  <!-- Empty State -->
+  @if (!loading() && expenses().length === 0) {
+    <div class="text-center py-16 animate-fade-in">
+      <div
+        class="inline-flex items-center justify-center w-24 h-24 bg-linear-to-br from-gray-100 to-gray-200 rounded-full mb-6 animate-bounce"
+      >
+        <svg class="w-12 h-12 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+          />
+        </svg>
+      </div>
+      <h3 class="text-2xl font-bold text-gray-900 mb-3">No pending items</h3>
+      <p class="text-gray-600 text-lg">
+        There are no expenses or clarification requests waiting for your review.
+      </p>
+      <div
+        class="mt-6 inline-flex items-center px-4 py-2 bg-green-50 text-green-800 rounded-full border border-green-200"
+      >
+        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+          />
+        </svg>
+        All caught up!
+      </div>
+    </div>
+  }
+</div>

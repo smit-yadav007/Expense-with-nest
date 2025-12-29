@@ -1,0 +1,629 @@
+<div class="min-h-screen bg-linear-to-br from-gray-50 via-white to-gray-100 p-6">
+  <div class="max-w-4xl mx-auto">
+    <!-- Header Section -->
+    <div class="mb-8 text-center">
+      <div
+        class="inline-flex items-center justify-center w-16 h-16 bg-linear-to-r from-indigo-500 to-purple-600 rounded-2xl shadow-lg mb-4 transform transition-all duration-300 hover:scale-110"
+      >
+        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M12 4v16m8-8H4"
+          ></path>
+        </svg>
+      </div>
+      <h1
+        class="text-3xl font-bold bg-linear-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent mb-2"
+      >
+        Submit Expense
+      </h1>
+      <p class="text-gray-600">Fill in the details below to submit your expense for approval</p>
+    </div>
+
+    <!-- Main Form Card -->
+    <div
+      class="bg-white/80 backdrop-blur-xl shadow-2xl rounded-2xl border border-gray-100/50 overflow-hidden"
+    >
+      <!-- Manager Assignment Warning -->
+      @if (managerCheckLoading) {
+        <div
+          class="bg-amber-50 border-l-4 border-amber-500 text-amber-700 px-6 py-4 flex items-center justify-center min-h-[200px]"
+        >
+          <svg
+            class="animate-spin h-5 w-5 mr-3 text-amber-500"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <circle
+              class="opacity-25"
+              cx="12"
+              cy="12"
+              r="10"
+              stroke="currentColor"
+              stroke-width="4"
+            ></circle>
+            <path
+              class="opacity-75"
+              fill="currentColor"
+              d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+            ></path>
+          </svg>
+          Checking your manager assignment...
+        </div>
+      } @else if (!hasManager) {
+        <div
+          class="bg-red-50 border-l-4 border-red-500 text-red-700 px-6 py-4 min-h-[200px] flex flex-col justify-center items-center text-center"
+        >
+          <div class="flex items-center mb-4">
+            <svg
+              class="w-8 h-8 mr-3 text-red-500"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"
+              ></path>
+            </svg>
+            <strong class="text-lg">Manager Not Assigned</strong>
+          </div>
+          <p class="text-sm mb-4 max-w-md">
+            You must have a manager assigned before submitting expenses. Please contact your
+            administrator to get a manager assigned to your profile.
+          </p>
+          <div class="bg-white/50 rounded-lg p-4 border border-red-200">
+            <p class="text-sm font-medium text-red-800 mb-2">Next Steps:</p>
+            <ul class="text-sm text-red-700 space-y-1">
+              <li>• Contact your HR department</li>
+              <li>• Request a manager assignment</li>
+              <li>• Return here once assigned</li>
+            </ul>
+          </div>
+        </div>
+      } @else {
+        <div class="bg-linear-to-r from-indigo-500 to-purple-600 px-8 py-4">
+          <div class="flex items-center space-x-3">
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
+              ></path>
+            </svg>
+            <h2 class="text-white font-semibold">Expense Details</h2>
+          </div>
+        </div>
+
+        <div class="p-8">
+          <form (ngSubmit)="submitExpense()" class="space-y-6">
+            <!-- Title -->
+            <div class="group">
+              <label for="title" class="block text-sm font-semibold text-gray-700 mb-2">
+                <svg
+                  class="w-4 h-4 mr-2 text-indigo-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"
+                  ></path>
+                </svg>
+                Title *
+              </label>
+              <input
+                id="title"
+                name="title"
+                type="text"
+                required
+                [(ngModel)]="title"
+                class="mt-1 block w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+                placeholder="Enter expense title"
+              />
+            </div>
+
+            <!-- Category and Date Row -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="group">
+                <label for="category" class="block text-sm font-semibold text-gray-700 mb-2">
+                  <svg
+                    class="w-4 h-4 mr-2 text-indigo-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"
+                    ></path>
+                  </svg>
+                  Category *
+                </label>
+                <select
+                  id="category"
+                  name="category"
+                  required
+                  [(ngModel)]="category"
+                  class="mt-1 block w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+                >
+                  <option value="">Select category</option>
+                  @for (cat of categories; track cat) {
+                    <option [value]="cat.name">{{ cat.name }}</option>
+                  }
+                </select>
+              </div>
+              <div class="group">
+                <label for="expenseDate" class="block text-sm font-semibold text-gray-700 mb-2"
+                  >Expense Date *
+                  <svg
+                    class="w-4 h-4 ml-2 text-indigo-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                    ></path>
+                  </svg>
+                </label>
+                <input
+                  id="expenseDate"
+                  name="expenseDate"
+                  type="date"
+                  required
+                  [(ngModel)]="expenseDate"
+                  [max]="todayDate"
+                  class="mt-1 block w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+                />
+              </div>
+            </div>
+
+            <!-- Amount and Currency Row -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="group">
+                <label for="amount" class="block text-sm font-semibold text-gray-700 mb-2">
+                  <svg
+                    class="w-4 h-4 mr-2 text-indigo-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                    ></path>
+                  </svg>
+                  Amount *
+                </label>
+                <div class="relative">
+                  <span
+                    class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500 font-medium"
+                    >$</span
+                  >
+                  <input
+                    id="amount"
+                    name="amount"
+                    type="number"
+                    required
+                    min="1"
+                    [(ngModel)]="amount"
+                    class="mt-1 block w-full pl-8 pr-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+                    placeholder="0.00"
+                  />
+                </div>
+              </div>
+              <div class="group">
+                <label for="currency" class="block text-sm font-semibold text-gray-700 mb-2">
+                  <svg
+                    class="w-4 h-4 mr-2 text-indigo-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M3 6h18M7 12h10m-7 6h4"
+                    ></path>
+                  </svg>
+                  Currency
+                </label>
+                <select
+                  id="currency"
+                  name="currency"
+                  [(ngModel)]="currency"
+                  class="mt-1 block w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+                >
+                  @for (curr of currencies; track curr) {
+                    <option [value]="curr">{{ curr }}</option>
+                  }
+                </select>
+              </div>
+            </div>
+
+            <!-- Project and Department Row -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="group">
+                <label for="project" class="block text-sm font-semibold text-gray-700 mb-2">
+                  <svg
+                    class="w-4 h-4 mr-2 text-indigo-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+                    ></path>
+                  </svg>
+                  Project
+                </label>
+                <input
+                  id="project"
+                  name="project"
+                  type="text"
+                  [(ngModel)]="project"
+                  class="mt-1 block w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+                  placeholder="Enter project name"
+                />
+              </div>
+              <div class="group">
+                <label for="department" class="block text-sm font-semibold text-gray-700 mb-2">
+                  <svg
+                    class="w-4 h-4 mr-2 text-indigo-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                    ></path>
+                  </svg>
+                  Department
+                </label>
+                <select
+                  id="department"
+                  name="department"
+                  [(ngModel)]="department"
+                  class="mt-1 block w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+                >
+                  <option value="">Select department</option>
+                  @for (dept of departments; track dept) {
+                    <option [value]="dept">{{ dept }}</option>
+                  }
+                </select>
+              </div>
+            </div>
+
+            <!-- Vendor Row -->
+            <div class="group">
+              <label for="vendor" class="block text-sm font-semibold text-gray-700 mb-2">
+                <svg
+                  class="w-4 h-4 mr-2 text-indigo-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"
+                  ></path>
+                </svg>
+                Vendor/Merchant
+              </label>
+              <input
+                id="vendor"
+                name="vendor"
+                type="text"
+                [(ngModel)]="vendor"
+                class="mt-1 block w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+                placeholder="Enter vendor or merchant name"
+              />
+            </div>
+
+            <!-- Payment Method -->
+            <div class="group">
+              <label for="paymentMethod" class="block text-sm font-semibold text-gray-700 mb-2"
+                >Payment Method *
+                <svg
+                  class="w-4 h-4 ml-2 text-indigo-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"
+                  ></path>
+                </svg>
+              </label>
+              <select
+                id="paymentMethod"
+                name="paymentMethod"
+                required
+                [(ngModel)]="paymentMethod"
+                class="mt-1 block w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300"
+              >
+                <option value="">Select payment method</option>
+                @for (method of paymentMethods; track method) {
+                  <option [value]="method">{{ method }}</option>
+                }
+              </select>
+            </div>
+
+            <!-- Business Purpose -->
+            <div class="group">
+              <label for="purpose" class="block text-sm font-semibold text-gray-700 mb-2"
+                >Business Purpose * (minimum 50 characters)
+                <svg
+                  class="w-4 h-4 ml-2 text-indigo-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                  ></path>
+                </svg>
+              </label>
+              <textarea
+                id="purpose"
+                name="purpose"
+                required
+                [(ngModel)]="businessPurpose"
+                rows="4"
+                class="mt-1 block w-full px-4 py-3 border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all duration-200 hover:border-gray-300 resize-none"
+                placeholder="Describe the business purpose of this expense..."
+              ></textarea>
+              <div class="mt-2 flex items-center justify-between">
+                <p class="text-sm text-gray-500">
+                  {{ businessPurpose.length }}/50 characters minimum
+                </p>
+                <div class="flex items-center space-x-2">
+                  @if (businessPurpose.length >= 50) {
+                    <svg
+                      class="w-4 h-4 text-green-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                      ></path>
+                    </svg>
+                    <span class="text-xs text-green-600 font-medium">Requirement met</span>
+                  } @else {
+                    <span class="text-xs text-amber-600 font-medium"
+                      >{{ 50 - businessPurpose.length }} more needed</span
+                    >
+                  }
+                </div>
+              </div>
+            </div>
+
+            <!-- Receipts -->
+            <div class="group">
+              <label class="block text-sm font-semibold text-gray-700 mb-2">
+                <svg
+                  class="w-4 h-4 mr-2 text-indigo-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"
+                  ></path>
+                </svg>
+                Receipts
+              </label>
+              <div
+                class="border-2 border-dashed border-gray-300 rounded-xl p-6 hover:border-indigo-400 transition-colors duration-200 bg-gray-50/50"
+              >
+                <app-file-uploader (filesChange)="onFilesChange($event)"></app-file-uploader>
+              </div>
+              <p class="mt-2 text-sm text-amber-600 flex items-center">
+                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"
+                  ></path>
+                </svg>
+                At least one receipt is required for submission
+              </p>
+            </div>
+
+            <!-- Error/Success Messages -->
+            @if (errorMessage) {
+              <div
+                class="bg-red-50 border-l-4 border-red-500 text-red-700 px-4 py-3 rounded-lg flex items-center animate-pulse"
+              >
+                <svg
+                  class="w-5 h-5 mr-3 text-red-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                  ></path>
+                </svg>
+                {{ errorMessage }}
+              </div>
+            }
+            @if (successMessage) {
+              <div
+                class="bg-green-50 border-l-4 border-green-500 text-green-700 px-4 py-3 rounded-lg flex items-center"
+              >
+                <svg
+                  class="w-5 h-5 mr-3 text-green-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                  ></path>
+                </svg>
+                {{ successMessage }}
+              </div>
+            }
+
+            <!-- Policy Validation -->
+            <div class="policy-validation-section">
+              <app-policy-validator
+                [expenseData]="expenseDataForValidation()"
+                [showWarnings]="true"
+                [showErrors]="true"
+                [showApproachingLimits]="true"
+                [realTimeValidation]="!isClarificationMode"
+                (validationChange)="onValidationChange($event)"
+                (isValidChange)="onIsValidChange($event)"
+              ></app-policy-validator>
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 pt-6">
+              <button
+                type="button"
+                (click)="saveDraft()"
+                [disabled]="isLoading || managerCheckLoading"
+                class="group flex-1 px-6 py-3 border border-gray-300 text-gray-700 bg-white rounded-xl hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 disabled:opacity-50 transition-all duration-200 transform hover:scale-105 hover:shadow-lg flex items-center justify-center"
+              >
+                <svg
+                  class="w-5 h-5 mr-2 transition-transform duration-200 group-hover:translate-y-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V2"
+                  ></path>
+                </svg>
+                @if (isLoading) {
+                  <svg
+                    class="animate-spin h-5 w-5 text-indigo-600"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <circle
+                      class="opacity-25"
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      stroke-width="4"
+                    ></circle>
+                    <path
+                      class="opacity-75"
+                      fill="currentColor"
+                      d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+                    ></path>
+                  </svg>
+                  Saving...
+                } @else {
+                  Save as Draft
+                }
+              </button>
+              <button
+                type="submit"
+                [disabled]="isLoading || managerCheckLoading || !hasManager || !isFormValid"
+                class="group flex-1 px-6 py-3 border border-transparent text-white bg-linear-to-r from-indigo-600 to-purple-600 rounded-xl hover:from-indigo-700 hover:to-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 disabled:opacity-50 disabled:from-gray-400 disabled:to-gray-500 transition-all duration-200 transform hover:scale-105 hover:shadow-lg flex items-center justify-center"
+              >
+                <svg
+                  class="w-5 h-5 mr-2 transition-transform duration-200 group-hover:translate-x-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"
+                  ></path>
+                </svg>
+                @if (isLoading) {
+                  <svg
+                    class="animate-spin h-5 w-5 text-white"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <circle
+                      class="opacity-25"
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      stroke-width="4"
+                    ></circle>
+                    <path
+                      class="opacity-75"
+                      fill="currentColor"
+                      d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+                    ></path>
+                  </svg>
+                  Submitting...
+                } @else {
+                  @if (!hasManager) {
+                    Manager Required
+                  } @else {
+                    Submit for Approval
+                  }
+                }
+              </button>
+            </div>
+          </form>
+        </div>
+      }
+    </div>
+  </div>
+</div>

@@ -1,0 +1,106 @@
+<div class="policy-validator" *ngIf="expenseData">
+  <!-- Validation Status Header -->
+  <div class="validation-header">
+    <div class="validation-status">
+      <span class="status-icon" [class]="getValidationStatusClass()">
+        {{ getValidationStatusIcon() }}
+      </span>
+      <span class="status-text" [class]="getValidationStatusClass()">
+        {{ getValidationSummary() }}
+      </span>
+    </div>
+
+    <div class="loading-indicator" *ngIf="isLoading">
+      <span class="spinner"></span>
+      Validating...
+    </div>
+  </div>
+
+  <!-- Policy Violations -->
+  <div class="violations-section" *ngIf="hasViolations() && (showErrors || showWarnings)">
+    <h4 class="section-title">Policy Issues</h4>
+
+    <!-- Error Violations -->
+    <div class="violations-group" *ngIf="showErrors && getErrorViolations().length > 0">
+      <h5 class="group-title error-title">Errors (Block Submission)</h5>
+      <div
+        class="violation-item error"
+        *ngFor="let violation of getErrorViolations()"
+        [class]="getSeverityClass(violation.severity)"
+      >
+        <div class="violation-header">
+          <span class="violation-icon">{{ getViolationIcon(violation.rule) }}</span>
+          <span class="violation-message">{{ violation.message }}</span>
+        </div>
+        <div class="violation-details" *ngIf="violation.currentValue && violation.limitValue">
+          <small> Current: {{ violation.currentValue }} | Limit: {{ violation.limitValue }} </small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Warning Violations -->
+    <div class="violations-group" *ngIf="showWarnings && getWarningViolations().length > 0">
+      <h5 class="group-title warning-title">Warnings (Can Submit)</h5>
+      <div
+        class="violation-item warning"
+        *ngFor="let violation of getWarningViolations()"
+        [class]="getSeverityClass(violation.severity)"
+      >
+        <div class="violation-header">
+          <span class="violation-icon">{{ getViolationIcon(violation.rule) }}</span>
+          <span class="violation-message">{{ violation.message }}</span>
+        </div>
+        <div class="violation-details" *ngIf="violation.currentValue && violation.limitValue">
+          <small> Current: {{ violation.currentValue }} | Limit: {{ violation.limitValue }} </small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Approaching Limits -->
+  <div class="approaching-limits-section" *ngIf="hasApproachingLimits() && showApproachingLimits">
+    <h4 class="section-title">Approaching Limits</h4>
+    <div class="limit-item" *ngFor="let limit of validationResult.approachingLimits">
+      <div class="limit-header">
+        <span class="limit-icon">{{ getApproachingLimitIcon(limit.type) }}</span>
+        <span class="limit-message">{{ limit.message }}</span>
+      </div>
+      <div class="limit-progress">
+        <div class="progress-bar">
+          <div
+            class="progress-fill"
+            [class]="getProgressClass(limit.percentage)"
+            [style.width.%]="limit.percentage"
+          ></div>
+        </div>
+        <span class="progress-text">{{ formatPercentage(limit.percentage) }}</span>
+      </div>
+      <div class="limit-details">
+        <small> {{ limit.currentValue }} / {{ limit.limitValue }} </small>
+      </div>
+    </div>
+  </div>
+
+  <!-- Validation Summary -->
+  <div class="validation-summary" *ngIf="hasValidated">
+    <div class="summary-row">
+      <span class="summary-label">Status:</span>
+      <span class="summary-value" [class]="getValidationStatusClass()">
+        {{ validationResult.isValid ? 'Valid' : 'Invalid' }}
+      </span>
+    </div>
+    <div class="summary-row" *ngIf="validationResult.errors.length > 0">
+      <span class="summary-label">Errors:</span>
+      <span class="summary-value error-count">{{ validationResult.errors.length }}</span>
+    </div>
+    <div class="summary-row" *ngIf="validationResult.warnings.length > 0">
+      <span class="summary-label">Warnings:</span>
+      <span class="summary-value warning-count">{{ validationResult.warnings.length }}</span>
+    </div>
+  </div>
+
+  <!-- Empty State -->
+  <div class="empty-state" *ngIf="!hasValidated && !isLoading">
+    <p>Enter expense details to validate against policies</p>
+  </div>
+</div>

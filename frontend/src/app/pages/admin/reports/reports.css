@@ -1,0 +1,184 @@
+/* Admin Reports Styles */
+.admin-overview-card {
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.admin-overview-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.admin-overview-card:nth-child(1) {
+  border-left-color: #8b5cf6;
+}
+
+.admin-overview-card:nth-child(2) {
+  border-left-color: #3b82f6;
+}
+
+.admin-overview-card:nth-child(3) {
+  border-left-color: #10b981;
+}
+
+.admin-overview-card:nth-child(4) {
+  border-left-color: #06b6d4;
+}
+
+/* User activity grid */
+.user-activity-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.user-activity-card {
+  transition: all 0.3s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.user-activity-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-color: #3b82f6;
+}
+
+/* Role badge styles */
+.role-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.role-admin {
+  background-color: #f3e8ff;
+  color: #7c3aed;
+}
+
+.role-manager {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.role-finance {
+  background-color: #d1fae5;
+  color: #059669;
+}
+
+.role-employee {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+/* Audit trail table */
+.audit-trail-table {
+  font-size: 0.875rem;
+}
+
+.audit-action-badge {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Compliance metrics */
+.compliance-card {
+  transition: all 0.3s ease;
+}
+
+.compliance-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.compliance-rate-high {
+  color: #059669;
+  background-color: #d1fae5;
+}
+
+.compliance-rate-medium {
+  color: #d97706;
+  background-color: #fed7aa;
+}
+
+.compliance-rate-low {
+  color: #dc2626;
+  background-color: #fee2e2;
+}
+
+/* Progress bars */
+.progress-bar-admin {
+  height: 8px;
+  border-radius: 4px;
+  background-color: #e5e7eb;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.8s ease-in-out;
+  border-radius: 4px;
+}
+
+.progress-admin {
+  background: linear-gradient(90deg, #8b5cf6, #7c3aed);
+}
+
+.progress-manager {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+}
+
+.progress-finance {
+  background: linear-gradient(90deg, #10b981, #059669);
+}
+
+.progress-employee {
+  background: linear-gradient(90deg, #6b7280, #4b5563);
+}
+
+/* Status distribution */
+.status-distribution-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.status-distribution-item:last-child {
+  border-bottom: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .user-activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-overview-cards {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .compliance-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-break {
+    page-break-before: always;
+  }
+
+  .admin-overview-cards {
+    page-break-inside: avoid;
+  }
+}

@@ -1,0 +1,16 @@
+.file-preview-container {
+  transition: all 0.3s ease;
+}
+
+.file-preview-container:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.file-preview-image {
+  transition: transform 0.2s ease;
+}
+
+.file-preview-image:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,1194 @@
+[2025-12-05T07:46:21.201Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T07:46:21.210Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T07:56:50.026Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T07:56:50.035Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:01:26.396Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:01:26.407Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:01:29.480Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:01:29.490Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:01:36.251Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:01:36.259Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:09:09.407Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:09:09.417Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:11:40.285Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:11:40.294Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:11:49.514Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:11:49.522Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:11:51.770Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:11:51.777Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:11:58.403Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:11:58.413Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:12:57.683Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:12:57.692Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:12:59.651Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:12:59.661Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:13:19.092Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:13:19.101Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:13:22.153Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:13:22.163Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:13:23.996Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:13:24.004Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:14:53.507Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:14:53.517Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:15:31.927Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:15:31.937Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T08:16:35.117Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T08:16:35.125Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T09:29:49.498Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T09:29:49.507Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T09:58:42.397Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T09:58:42.406Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T09:59:48.916Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T09:59:48.939Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T10:02:29.817Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T10:02:29.836Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T10:07:06.115Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T10:07:06.138Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T10:30:19.473Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T10:30:19.492Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T10:41:41.631Z] ERROR: Cannot read properties of undefined (reading 'authService')
+[2025-12-05T10:44:04.557Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T10:44:04.577Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T10:44:27.869Z] ERROR: Cannot read properties of undefined (reading 'authService')
+[2025-12-05T10:47:17.645Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T10:47:17.665Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T10:48:50.412Z] ERROR: Expected double-quoted property name in JSON at position 72 (line 4 column 1)
+[2025-12-05T10:49:00.735Z] ERROR: Cannot read properties of undefined (reading 'authService')
+[2025-12-05T10:50:04.920Z] ERROR: Cannot read properties of undefined (reading 'authService')
+[2025-12-05T10:50:22.201Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T10:50:22.223Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T10:50:49.756Z] ERROR: Email already exists
+[2025-12-05T10:50:56.150Z] ERROR: Email not verified
+[2025-12-05T10:59:16.486Z] ERROR: User validation failed: reportingManager: Cast to ObjectId failed for value "Jane Smith" (type string) at path "reportingManager" because of "BSONError"
+[2025-12-05T11:00:06.910Z] ERROR: [
+  {
+    "expected": "string",
+    "code": "invalid_type",
+    "path": [
+      "reportingManager"
+    ],
+    "message": "Invalid input: expected string, received null"
+  }
+]
+[2025-12-05T11:00:30.019Z] ERROR: User validation failed: reportingManager: Cast to ObjectId failed for value "Jane Smith" (type string) at path "reportingManager" because of "BSONError"
+[2025-12-05T11:15:07.336Z] ERROR: [
+  {
+    "expected": "string",
+    "code": "invalid_type",
+    "path": [
+      "reportingManager"
+    ],
+    "message": "Invalid input: expected string, received null"
+  }
+]
+[2025-12-05T11:16:25.024Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T11:16:25.045Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T11:16:39.599Z] ERROR: Email sending failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-05T11:18:33.740Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T11:18:33.761Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T11:19:27.041Z] ERROR: Email already exists
+[2025-12-05T11:19:40.225Z] ERROR: Email sending failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-05T11:19:40.225Z] ERROR: Failed to send verification email to john.doe@example.com: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-05T11:23:07.535Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T11:23:07.557Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T11:23:11.110Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T11:23:11.133Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T11:23:13.783Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T11:23:13.792Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-05T11:23:13.795Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T11:23:41.433Z] ERROR: Email sending failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-05T11:23:41.433Z] ERROR: Failed to send verification email to john.don@example.com: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-05T11:24:53.606Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T11:24:53.628Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T11:24:58.453Z] INFO: Mail service connection verified successfully
+[2025-12-05T11:25:35.780Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T11:28:52.440Z] INFO: Welcome email sent to john.don@example.com
+[2025-12-05T11:29:47.340Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T11:33:29.902Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T11:35:43.184Z] ERROR: Email already exists
+[2025-12-05T11:38:50.236Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T12:33:04.302Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T12:33:04.311Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T12:33:06.163Z] INFO: Mail service connection verified successfully
+[2025-12-05T12:33:52.725Z] INFO: Welcome email sent to john.don@example.com
+[2025-12-05T12:35:12.420Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T12:35:12.443Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T12:35:14.307Z] INFO: Mail service connection verified successfully
+[2025-12-05T12:35:17.209Z] ERROR: Invalid or expired verification token
+[2025-12-05T12:35:30.916Z] ERROR: Invalid or expired verification token
+[2025-12-05T12:36:46.973Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T12:37:50.509Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T12:37:50.531Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T12:37:52.373Z] INFO: Mail service connection verified successfully
+[2025-12-05T12:39:05.360Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T12:39:52.088Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T12:39:52.098Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T12:39:53.983Z] INFO: Mail service connection verified successfully
+[2025-12-05T12:40:44.706Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T12:40:44.727Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T12:40:47.069Z] INFO: Mail service connection verified successfully
+[2025-12-05T12:40:52.582Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T12:40:58.679Z] ERROR: Email sending failed: Data command failed: 550 5.7.0 Too many emails per second. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-05T12:42:55.113Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T12:42:55.134Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T12:42:57.683Z] INFO: Mail service connection verified successfully
+[2025-12-05T12:43:16.664Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T12:43:24.816Z] ERROR: Email sending failed: Data command failed: 550 5.7.0 Too many emails per second. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-05T12:43:24.816Z] WARN: Mailtrap rate limit reached, email skipped
+[2025-12-05T12:43:24.816Z] INFO: Welcome email sent to john.don@example.com
+[2025-12-05T12:47:00.342Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T12:47:00.365Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T12:47:02.211Z] INFO: Mail service connection verified successfully
+[2025-12-05T12:47:08.707Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-05T12:47:08.733Z] INFO: 📦 MongoDB connected successfully
+[2025-12-05T12:47:10.567Z] INFO: Mail service connection verified successfully
+[2025-12-05T12:47:30.581Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T12:47:39.008Z] ERROR: Email sending failed: Data command failed: 550 5.7.0 Too many emails per second. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-05T12:47:39.008Z] WARN: Mailtrap rate limit reached, email skipped
+[2025-12-05T12:47:39.008Z] WARN: Welcome email skipped for john.don@example.com: rate_limit
+[2025-12-05T12:49:27.793Z] ERROR: Email not verified
+[2025-12-05T12:49:34.160Z] ERROR: Invalid credentials
+[2025-12-05T12:51:47.752Z] INFO: Verification email sent to john.don@example.com
+[2025-12-05T12:51:55.877Z] ERROR: Email sending failed: Data command failed: 550 5.7.0 Too many emails per second. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-05T12:51:55.877Z] WARN: Mailtrap rate limit reached, email skipped
+[2025-12-05T12:51:55.878Z] WARN: Welcome email skipped for john.don@example.com: rate_limit
+[2025-12-08T04:25:09.489Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T04:25:09.499Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T04:25:11.378Z] INFO: Mail service connection verified successfully
+[2025-12-08T04:30:15.257Z] INFO: Verification email sent to john.don@example.com
+[2025-12-08T04:30:30.774Z] INFO: Welcome email sent to john.don@example.com
+[2025-12-08T04:51:25.539Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T04:51:25.558Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T04:51:27.494Z] INFO: Mail service connection verified successfully
+[2025-12-08T04:51:46.800Z] INFO: Verification email sent to smit.yadav@example.com
+[2025-12-08T04:52:04.255Z] INFO: Welcome email sent to smit.yadav@example.com
+[2025-12-08T04:58:44.430Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T04:58:44.441Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T04:58:46.296Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:04:52.697Z] ERROR: User already verified
+[2025-12-08T05:05:17.703Z] INFO: Verification email sent to john.doe@example.com
+[2025-12-08T05:05:31.945Z] INFO: Welcome email sent to john.doe@example.com
+[2025-12-08T05:07:36.529Z] INFO: Verification email sent to smit.yadav2@example.com
+[2025-12-08T05:09:12.458Z] INFO: Welcome email sent to smit.yadav2@example.com
+[2025-12-08T05:12:01.634Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:12:01.658Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:12:03.583Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:12:08.800Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:12:08.810Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:12:11.171Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:12:11.184Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:12:13.004Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:19:46.555Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:19:46.566Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:19:48.775Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:19:53.203Z] ERROR: Invalid or expired token
+[2025-12-08T05:20:35.461Z] ERROR: Insufficient permissions
+[2025-12-08T05:21:09.766Z] ERROR: Insufficient permissions
+[2025-12-08T05:21:11.885Z] ERROR: Insufficient permissions
+[2025-12-08T05:23:51.365Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:23:51.375Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:23:53.261Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:24:58.943Z] INFO: Connected to MongoDB
+[2025-12-08T05:24:59.014Z] INFO: User created: admin@company.com
+[2025-12-08T05:24:59.070Z] INFO: User created: manager@company.com
+[2025-12-08T05:24:59.122Z] INFO: User created: finance@company.com
+[2025-12-08T05:24:59.174Z] INFO: User created: employee@company.com
+[2025-12-08T05:24:59.174Z] INFO: Seeding completed successfully
+[2025-12-08T05:24:59.176Z] INFO: MongoDB connection closed
+[2025-12-08T05:27:42.233Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:27:42.243Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:27:44.176Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:30:41.438Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:30:41.449Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:30:44.422Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:30:44.434Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:34:22.477Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:34:22.487Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:34:25.434Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:34:31.397Z] ERROR: Insufficient permissions
+[2025-12-08T05:40:46.891Z] ERROR: Insufficient permissions
+[2025-12-08T05:46:57.842Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:46:57.853Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:46:59.744Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:47:07.480Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:47:07.492Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:47:09.306Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:47:47.714Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:47:47.730Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:47:50.195Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:47:50.205Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:47:52.050Z] INFO: Mail service connection verified successfully
+[2025-12-08T05:48:05.749Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T05:48:05.759Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T05:48:08.254Z] INFO: Mail service connection verified successfully
+[2025-12-08T06:36:17.052Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T06:36:17.064Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T06:36:21.410Z] INFO: Mail service connection verified successfully
+[2025-12-08T06:39:40.224Z] ERROR: File too large
+[2025-12-08T06:40:19.685Z] ERROR: Expense validation failed: expenseId: Path `expenseId` is required., businessPurpose: Path `businessPurpose` (`Lunch meeting with client to f...`, length 47) is shorter than the minimum allowed length (50).
+[2025-12-08T06:41:50.703Z] ERROR: Expense validation failed: expenseId: Path `expenseId` is required.
+[2025-12-08T06:44:14.047Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T06:44:14.059Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T06:44:15.897Z] INFO: Mail service connection verified successfully
+[2025-12-08T06:45:13.223Z] ERROR: Expense validation failed: expenseId: Path `expenseId` is required.
+[2025-12-08T06:45:48.570Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T06:45:48.581Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T06:45:56.237Z] INFO: Mail service connection verified successfully
+[2025-12-08T06:46:27.262Z] ERROR: Expense validation failed: expenseId: Path `expenseId` is required.
+[2025-12-08T06:54:36.605Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T06:54:36.617Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T06:54:38.449Z] INFO: Mail service connection verified successfully
+[2025-12-08T06:54:46.625Z] ERROR: Expense validation failed: expenseId: Path `expenseId` is required.
+[2025-12-08T06:55:16.688Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T06:55:16.701Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T06:55:18.564Z] INFO: Mail service connection verified successfully
+[2025-12-08T06:55:22.133Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T06:55:22.143Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T06:55:24.016Z] INFO: Mail service connection verified successfully
+[2025-12-08T07:08:00.544Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:08:00.554Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:08:07.749Z] INFO: Mail service connection verified successfully
+[2025-12-08T07:11:08.012Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:11:08.024Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:11:10.602Z] INFO: Mail service connection verified successfully
+[2025-12-08T07:12:56.848Z] ERROR: Invalid or expired token
+[2025-12-08T07:21:39.930Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:21:39.944Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:21:43.133Z] INFO: Mail service connection verified successfully
+[2025-12-08T07:23:15.128Z] ERROR: Invalid or expired token
+[2025-12-08T07:26:22.006Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:26:22.023Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:26:24.527Z] INFO: Mail service connection verified successfully
+[2025-12-08T07:30:24.178Z] ERROR: Invalid or expired token
+[2025-12-08T07:32:09.983Z] ERROR: Invalid or expired token
+[2025-12-08T07:42:50.054Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:42:50.067Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:42:53.700Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:42:53.720Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:42:57.182Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:42:57.201Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:43:00.672Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:43:00.684Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:43:02.487Z] INFO: Mail service connection verified successfully
+[2025-12-08T07:43:10.071Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:43:10.083Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:43:11.903Z] INFO: Mail service connection verified successfully
+[2025-12-08T07:43:29.869Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:43:29.879Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:43:31.706Z] INFO: Mail service connection verified successfully
+[2025-12-08T07:43:38.989Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T07:43:38.999Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T07:43:40.819Z] INFO: Mail service connection verified successfully
+[2025-12-08T07:43:50.744Z] ERROR: Invalid or expired token
+[2025-12-08T08:04:38.141Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T08:04:38.153Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T08:04:40.048Z] INFO: Mail service connection verified successfully
+[2025-12-08T08:04:45.931Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T08:04:45.944Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T08:04:47.808Z] INFO: Mail service connection verified successfully
+[2025-12-08T08:09:57.220Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T08:09:57.232Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T08:09:59.487Z] INFO: Mail service connection verified successfully
+[2025-12-08T08:10:03.918Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T08:10:03.928Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T08:10:05.788Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:19:02.803Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:19:02.813Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:19:10.411Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:19:10.423Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:19:12.294Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:22:20.620Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:22:20.630Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:22:22.507Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:26:57.140Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:26:57.152Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:27:51.907Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:27:51.917Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:27:54.849Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:32:12.380Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:32:12.391Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:32:14.226Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:32:46.375Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:32:46.384Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:32:49.445Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:45:56.484Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:45:56.496Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:45:58.360Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:46:23.975Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:46:23.985Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:46:25.805Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:48:54.384Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:48:54.397Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:48:57.455Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:48:57.466Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:49:01.199Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:49:01.213Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:49:04.222Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:49:04.234Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:49:06.485Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:51:05.934Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:51:05.943Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:51:08.524Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:51:19.073Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:51:19.084Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:51:21.100Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:53:39.186Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:53:39.203Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:53:43.527Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:53:48.797Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:53:48.814Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:53:51.421Z] INFO: Mail service connection verified successfully
+[2025-12-08T09:59:53.630Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T09:59:53.642Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T09:59:55.509Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:03:22.870Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:03:22.880Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:03:32.842Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:03:32.852Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:03:37.861Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:06:21.179Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:06:21.192Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:06:40.980Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:06:40.991Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:06:42.834Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:09:07.790Z] ERROR: Insufficient permissions
+[2025-12-08T10:09:33.674Z] ERROR: Insufficient permissions
+[2025-12-08T10:09:38.652Z] ERROR: Insufficient permissions
+[2025-12-08T10:09:55.175Z] ERROR: Insufficient permissions
+[2025-12-08T10:13:05.239Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:13:05.248Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:13:07.139Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:19:27.034Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:19:27.044Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:19:34.489Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:21:57.966Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:21:57.977Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:21:59.935Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:28:17.479Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:28:17.491Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:28:20.094Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:28:57.676Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:28:57.687Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:28:59.531Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:31:52.435Z] ERROR: Insufficient permissions
+[2025-12-08T10:37:40.715Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:37:40.725Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:37:43.048Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:37:51.221Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:37:51.231Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:37:54.727Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:39:17.136Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:39:17.146Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:39:19.423Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:39:20.190Z] ERROR: Category not found
+[2025-12-08T10:39:34.538Z] ERROR: Category already exists
+[2025-12-08T10:52:00.753Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:52:00.763Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:52:02.665Z] INFO: Mail service connection verified successfully
+[2025-12-08T10:52:13.416Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T10:52:13.426Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T10:52:15.255Z] INFO: Mail service connection verified successfully
+[2025-12-08T12:08:43.936Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-08T12:08:43.946Z] INFO: 📦 MongoDB connected successfully
+[2025-12-08T12:08:46.267Z] INFO: Mail service connection verified successfully
+[2025-12-08T12:14:40.436Z] ERROR: Invalid or expired token
+[2025-12-08T12:17:04.116Z] ERROR: Insufficient permissions
+[2025-12-08T12:17:12.721Z] ERROR: Insufficient permissions
+[2025-12-08T12:17:14.387Z] ERROR: Insufficient permissions
+[2025-12-08T12:18:34.424Z] ERROR: [
+  {
+    "origin": "string",
+    "code": "too_small",
+    "minimum": 8,
+    "inclusive": true,
+    "path": [
+      "password"
+    ],
+    "message": "Password must be at least 8 characters long"
+  }
+]
+[2025-12-08T12:19:08.554Z] ERROR: Invalid credentials
+[2025-12-08T12:25:22.084Z] INFO: Verification email sent to smit.yadav@example.com
+[2025-12-08T12:25:46.174Z] ERROR: Email not verified
+[2025-12-08T12:26:20.030Z] INFO: Welcome email sent to smit.yadav@example.com
+[2025-12-08T12:36:26.094Z] ERROR: [
+  {
+    "expected": "string",
+    "code": "invalid_type",
+    "path": [
+      "fullName"
+    ],
+    "message": "Invalid input: expected string, received undefined"
+  }
+]
+[2025-12-08T12:40:52.230Z] INFO: Verification email sent to naman@mathur.com
+[2025-12-08T12:42:34.985Z] ERROR: Email not verified
+[2025-12-08T12:43:00.445Z] INFO: Welcome email sent to naman@mathur.com
+[2025-12-09T04:31:10.295Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T04:31:10.305Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T04:31:12.512Z] INFO: Mail service connection verified successfully
+[2025-12-09T04:34:27.250Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T04:34:27.261Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T04:34:29.219Z] INFO: Mail service connection verified successfully
+[2025-12-09T04:34:33.093Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T04:34:33.104Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T04:34:35.113Z] INFO: Mail service connection verified successfully
+[2025-12-09T04:34:38.945Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T04:34:38.956Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T04:34:40.824Z] INFO: Mail service connection verified successfully
+[2025-12-09T04:34:44.419Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T04:34:44.432Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T04:34:46.629Z] INFO: Mail service connection verified successfully
+[2025-12-09T04:36:29.263Z] ERROR: Invalid or expired token
+[2025-12-09T06:09:12.829Z] INFO: Verification email sent to demo@test.com
+[2025-12-09T06:09:44.963Z] INFO: Welcome email sent to demo@test.com
+[2025-12-09T06:36:33.067Z] ERROR: Invalid or expired token
+[2025-12-09T06:38:50.626Z] ERROR: Employee has no assigned manager
+[2025-12-09T06:39:37.480Z] ERROR: Employee has no assigned manager
+[2025-12-09T06:45:47.728Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T06:45:47.742Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T06:45:50.126Z] INFO: Mail service connection verified successfully
+[2025-12-09T06:56:54.070Z] ERROR: Too many files
+[2025-12-09T07:21:23.666Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T07:21:23.698Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T07:21:26.215Z] INFO: Mail service connection verified successfully
+[2025-12-09T07:21:41.693Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T07:21:41.706Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T07:21:43.678Z] INFO: Mail service connection verified successfully
+[2025-12-09T07:23:44.632Z] ERROR: Expense not found
+[2025-12-09T07:24:01.923Z] ERROR: Access denied
+[2025-12-09T07:24:19.273Z] ERROR: Only drafts can be edited
+[2025-12-09T07:39:47.104Z] ERROR: E11000 duplicate key error collection: expense-tracker.expenses index: expenseId_1 dup key: { expenseId: "EXP-2025-0003" }
+[2025-12-09T09:14:21.161Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T09:14:21.171Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T09:14:23.065Z] INFO: Mail service connection verified successfully
+[2025-12-09T10:39:53.514Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T10:39:53.526Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T10:40:38.235Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T10:40:38.245Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T10:40:40.146Z] INFO: Mail service connection verified successfully
+[2025-12-09T10:53:44.687Z] ERROR: Invalid or expired token
+[2025-12-09T10:55:14.985Z] ERROR: Expected double-quoted property name in JSON at position 172 (line 9 column 1)
+[2025-12-09T10:59:16.139Z] ERROR: Email already exists
+[2025-12-09T11:11:53.789Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T11:11:53.800Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T11:11:55.723Z] INFO: Mail service connection verified successfully
+[2025-12-09T11:28:04.471Z] ERROR: User not found
+[2025-12-09T11:43:53.309Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T11:43:53.329Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T11:43:55.171Z] INFO: Mail service connection verified successfully
+[2025-12-09T11:46:44.596Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T11:46:44.609Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T11:46:47.372Z] INFO: Mail service connection verified successfully
+[2025-12-09T12:18:52.693Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-09T12:18:52.703Z] INFO: 📦 MongoDB connected successfully
+[2025-12-09T12:18:54.609Z] INFO: Mail service connection verified successfully
+[2025-12-09T12:32:46.239Z] INFO: Verification email sent to demo@test.com
+[2025-12-09T12:32:57.150Z] INFO: Welcome email sent to demo@test.com
+[2025-12-10T04:40:39.390Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T04:40:39.400Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T04:40:41.628Z] INFO: Mail service connection verified successfully
+[2025-12-10T05:08:09.029Z] ERROR: E11000 duplicate key error collection: expense-tracker.expenses index: expenseId_1 dup key: { expenseId: "EXP-2025-0003" }
+[2025-12-10T05:12:54.531Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:12:54.561Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:14:25.422Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:14:25.442Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:14:27.706Z] INFO: Mail service connection verified successfully
+[2025-12-10T05:27:24.440Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:27:24.454Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:27:26.885Z] INFO: Mail service connection verified successfully
+[2025-12-10T05:27:41.202Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:27:41.213Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:27:53.410Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:27:53.427Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:27:55.638Z] INFO: Mail service connection verified successfully
+[2025-12-10T05:28:09.209Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:28:09.223Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:28:20.081Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:28:20.092Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:28:21.986Z] INFO: Mail service connection verified successfully
+[2025-12-10T05:46:14.599Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:46:14.616Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:46:16.540Z] INFO: Mail service connection verified successfully
+[2025-12-10T05:46:20.084Z] ERROR: Invalid or expired token
+[2025-12-10T05:46:43.677Z] ERROR: Invalid credentials
+[2025-12-10T05:47:50.526Z] ERROR: Invalid credentials
+[2025-12-10T05:49:19.063Z] ERROR: Invalid credentials
+[2025-12-10T05:49:35.418Z] ERROR: [
+  {
+    "origin": "string",
+    "code": "invalid_format",
+    "format": "email",
+    "pattern": "/^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$/",
+    "path": [
+      "email"
+    ],
+    "message": "Invalid email format"
+  }
+]
+[2025-12-10T05:49:42.051Z] ERROR: Invalid credentials
+[2025-12-10T05:49:49.140Z] ERROR: Invalid credentials
+[2025-12-10T05:51:40.825Z] INFO: Connected to MongoDB
+[2025-12-10T05:51:40.846Z] INFO: User already exists: admin@company.com
+[2025-12-10T05:51:40.851Z] INFO: User already exists: manager@company.com
+[2025-12-10T05:51:40.854Z] INFO: User already exists: finance@company.com
+[2025-12-10T05:51:40.858Z] INFO: User already exists: employee@company.com
+[2025-12-10T05:51:40.858Z] INFO: Seeding completed successfully
+[2025-12-10T05:51:40.861Z] INFO: MongoDB connection closed
+[2025-12-10T05:51:52.341Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:51:52.359Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:51:54.285Z] INFO: Mail service connection verified successfully
+[2025-12-10T05:52:24.106Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T05:52:24.124Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T05:52:26.499Z] INFO: Mail service connection verified successfully
+[2025-12-10T05:52:29.458Z] INFO: Connected to MongoDB
+[2025-12-10T05:52:29.475Z] INFO: Updated 0 users to verified status
+[2025-12-10T05:52:29.484Z] INFO: Current users in database:
+[2025-12-10T05:52:29.484Z] INFO: - admin@company.com (ADMIN) - Verified: true
+[2025-12-10T05:52:29.485Z] INFO: - manager@company.com (MANAGER) - Verified: true
+[2025-12-10T05:52:29.485Z] INFO: - finance@company.com (FINANCE) - Verified: true
+[2025-12-10T05:52:29.485Z] INFO: - employee@company.com (EMPLOYEE) - Verified: true
+[2025-12-10T05:52:29.485Z] INFO: - smit.yadav@example.com (EMPLOYEE) - Verified: true
+[2025-12-10T05:52:29.485Z] INFO: - naman@mathur.com (EMPLOYEE) - Verified: true
+[2025-12-10T05:52:29.485Z] INFO: - demo@test.com (EMPLOYEE) - Verified: true
+[2025-12-10T05:52:29.489Z] INFO: MongoDB connection closed
+[2025-12-10T05:54:31.514Z] ERROR: Invalid credentials
+[2025-12-10T05:59:11.651Z] ERROR: Insufficient permissions
+[2025-12-10T06:00:57.891Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T06:00:57.904Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T06:01:00.181Z] INFO: Mail service connection verified successfully
+[2025-12-10T07:03:44.669Z] ERROR: Invalid credentials
+[2025-12-10T07:28:05.680Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T07:28:05.810Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T07:28:07.777Z] INFO: Mail service connection verified successfully
+[2025-12-10T07:34:40.988Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T07:34:41.004Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T07:34:42.900Z] INFO: Mail service connection verified successfully
+[2025-12-10T08:07:24.788Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T08:07:24.800Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T08:07:26.721Z] INFO: Mail service connection verified successfully
+[2025-12-10T08:07:34.788Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T08:07:34.801Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T08:07:36.727Z] INFO: Mail service connection verified successfully
+[2025-12-10T08:10:37.301Z] ERROR: [
+  {
+    "origin": "string",
+    "code": "too_small",
+    "minimum": 8,
+    "inclusive": true,
+    "path": [
+      "password"
+    ],
+    "message": "Password must be at least 8 characters long"
+  }
+]
+[2025-12-10T09:54:12.693Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T09:54:12.703Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T09:54:14.846Z] INFO: Mail service connection verified successfully
+[2025-12-10T09:56:56.268Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T09:56:56.279Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T09:56:58.519Z] INFO: Mail service connection verified successfully
+[2025-12-10T10:11:04.849Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T10:11:04.861Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T10:11:07.112Z] INFO: Mail service connection verified successfully
+[2025-12-10T10:11:14.589Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T10:11:14.604Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T10:11:20.254Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T10:11:20.269Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T10:11:24.573Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T10:11:24.587Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T10:11:26.807Z] INFO: Mail service connection verified successfully
+[2025-12-10T10:20:15.991Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T10:20:16.003Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T10:20:17.948Z] INFO: Mail service connection verified successfully
+[2025-12-10T10:20:34.118Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T10:20:34.133Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T10:20:35.952Z] INFO: Mail service connection verified successfully
+[2025-12-10T12:20:36.736Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T12:20:36.758Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T12:20:41.614Z] INFO: Mail service connection verified successfully
+[2025-12-10T12:21:23.836Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T12:21:23.876Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T12:21:25.850Z] INFO: Mail service connection verified successfully
+[2025-12-10T12:43:08.374Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T12:43:08.387Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T12:43:10.308Z] INFO: Mail service connection verified successfully
+[2025-12-10T13:07:08.552Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T13:07:08.572Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T13:07:10.553Z] INFO: Mail service connection verified successfully
+[2025-12-10T13:27:23.326Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T13:27:23.339Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T13:27:25.168Z] INFO: Mail service connection verified successfully
+[2025-12-10T13:28:58.783Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-10T13:28:58.800Z] INFO: 📦 MongoDB connected successfully
+[2025-12-10T13:29:00.637Z] INFO: Mail service connection verified successfully
+[2025-12-11T04:30:20.453Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T04:30:20.464Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T04:30:22.393Z] INFO: Mail service connection verified successfully
+[2025-12-11T04:43:08.631Z] ERROR: Paid amount is required
+[2025-12-11T04:52:52.353Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T04:52:52.373Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T04:52:54.410Z] INFO: Mail service connection verified successfully
+[2025-12-11T05:01:13.844Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T05:01:13.859Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T05:01:15.759Z] INFO: Mail service connection verified successfully
+[2025-12-11T05:05:53.328Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T05:05:53.344Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T05:05:55.292Z] INFO: Mail service connection verified successfully
+[2025-12-11T05:09:49.176Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T05:09:49.195Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T05:09:55.469Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T05:09:55.497Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T05:09:57.481Z] INFO: Mail service connection verified successfully
+[2025-12-11T05:11:31.550Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T05:11:31.565Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T05:11:33.471Z] INFO: Mail service connection verified successfully
+[2025-12-11T05:17:26.250Z] ERROR: Invalid or expired token
+[2025-12-11T05:23:54.056Z] ERROR: Invalid or expired token
+[2025-12-11T06:00:39.917Z] INFO: Verification email sent to yash@soni.com
+[2025-12-11T06:00:54.031Z] INFO: Welcome email sent to yash@soni.com
+[2025-12-11T06:02:37.005Z] ERROR: Employee has no assigned manager
+[2025-12-11T06:58:19.884Z] ERROR: Invalid or expired token
+[2025-12-11T06:59:24.539Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T06:59:24.551Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T06:59:27.603Z] INFO: Mail service connection verified successfully
+[2025-12-11T07:02:26.560Z] INFO: Verification email sent to yash@vaghela.com
+[2025-12-11T07:02:43.311Z] INFO: Welcome email sent to yash@vaghela.com
+[2025-12-11T07:58:55.422Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T07:58:55.453Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T07:58:57.501Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:24:11.864Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:24:11.886Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:24:14.002Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:28:00.559Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:28:00.574Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:28:02.924Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:34:42.563Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:34:42.578Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:34:44.515Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:34:51.741Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:34:51.758Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:34:53.648Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:35:00.177Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:35:00.192Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:35:07.445Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:35:07.461Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:35:09.461Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:35:15.507Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:35:15.521Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:35:17.406Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:35:30.816Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:35:30.832Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:35:32.768Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:35:49.033Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:35:49.047Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:35:51.104Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:36:12.854Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:36:12.868Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:36:14.869Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:37:45.727Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:37:45.738Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:37:47.658Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:38:04.963Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:38:04.980Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:38:13.182Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:38:55.501Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:38:55.516Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:38:57.408Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:39:07.449Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:39:07.466Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:39:09.375Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:39:52.051Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:39:52.063Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:39:54.399Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:43:45.094Z] INFO: Approval email sent to employee naman@mathur.com
+[2025-12-11T08:46:24.137Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:46:24.154Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:46:26.453Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:46:32.259Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:46:32.282Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:46:34.232Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:46:40.925Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:46:40.947Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:46:42.943Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:48:35.769Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:48:35.787Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:48:37.823Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:49:01.311Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:49:01.336Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:49:03.182Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:49:15.642Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:49:15.661Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:49:17.598Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:49:31.362Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:49:31.384Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:49:33.300Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:50:00.002Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:50:00.027Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:50:09.518Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:50:09.540Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:50:11.586Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:50:26.558Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:50:26.577Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:50:28.490Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:50:55.930Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:50:55.948Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:50:55.998Z] INFO: ✓ Default system settings seeded successfully
+[2025-12-11T08:50:57.994Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:51:24.154Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:51:24.175Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:51:24.197Z] INFO: ✓ System settings already exist
+[2025-12-11T08:51:26.473Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:51:43.595Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:51:43.615Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:51:43.646Z] INFO: ✓ System settings already exist
+[2025-12-11T08:51:45.646Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:51:56.725Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:51:56.746Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:51:56.782Z] INFO: ✓ System settings already exist
+[2025-12-11T08:51:58.599Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:56:13.102Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T08:56:13.120Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T08:56:13.144Z] INFO: ✓ System settings already exist
+[2025-12-11T08:56:15.071Z] INFO: Mail service connection verified successfully
+[2025-12-11T08:57:19.642Z] ERROR: Invalid or expired token
+[2025-12-11T08:57:49.641Z] ERROR: Invalid or expired token
+[2025-12-11T08:58:18.475Z] INFO: Verification email sent to rahul.bera.sa4@gmail.com
+[2025-12-11T08:58:20.537Z] ERROR: Invalid or expired token
+[2025-12-11T08:58:31.529Z] INFO: Welcome email sent to rahul.bera.sa4@gmail.com
+[2025-12-11T09:00:19.584Z] ERROR: Invalid or expired token
+[2025-12-11T09:00:19.639Z] ERROR: Invalid or expired token
+[2025-12-11T09:00:22.792Z] ERROR: Email not verified
+[2025-12-11T09:04:02.881Z] ERROR: Invalid or expired token
+[2025-12-11T09:11:24.859Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T09:11:24.883Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T09:11:24.915Z] INFO: ✓ System settings already exist
+[2025-12-11T09:11:26.926Z] INFO: Mail service connection verified successfully
+[2025-12-11T09:20:01.332Z] ERROR: File too large
+[2025-12-11T09:22:26.531Z] INFO: Clarification request email sent to employee dhaval.soni@gmail.com
+[2025-12-11T09:22:37.424Z] ERROR: Expense is not pending manager approval
+[2025-12-11T09:22:38.703Z] ERROR: Expense is not pending manager approval
+[2025-12-11T09:22:44.292Z] ERROR: Expense is not pending manager approval
+[2025-12-11T09:22:51.557Z] ERROR: Expense is not pending manager approval
+[2025-12-11T09:24:14.365Z] INFO: Approval email sent to employee dhaval.soni@gmail.com
+[2025-12-11T09:25:55.236Z] ERROR: Invalid or expired token
+[2025-12-11T09:25:55.299Z] ERROR: Invalid or expired token
+[2025-12-11T09:40:55.235Z] ERROR: Invalid or expired token
+[2025-12-11T09:49:03.255Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T09:49:03.270Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T09:49:03.285Z] INFO: ✓ System settings already exist
+[2025-12-11T09:49:05.345Z] INFO: Mail service connection verified successfully
+[2025-12-11T09:49:15.320Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T09:49:15.333Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T09:49:15.352Z] INFO: ✓ System settings already exist
+[2025-12-11T09:49:17.279Z] INFO: Mail service connection verified successfully
+[2025-12-11T10:30:04.868Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T10:30:04.880Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T10:30:04.901Z] INFO: ✓ System settings already exist
+[2025-12-11T10:30:06.956Z] INFO: Mail service connection verified successfully
+[2025-12-11T10:30:50.086Z] ERROR: Invalid or expired token
+[2025-12-11T10:31:20.087Z] ERROR: Invalid or expired token
+[2025-12-11T10:31:32.637Z] INFO: Verification email sent to naya@user.com
+[2025-12-11T10:31:36.652Z] ERROR: Invalid or expired token
+[2025-12-11T10:31:41.294Z] ERROR: Email sending failed: Data command failed: 550 5.7.0 Too many emails per second. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-11T10:31:41.294Z] WARN: Mailtrap rate limit reached, email skipped
+[2025-12-11T10:31:41.294Z] WARN: Welcome email skipped for naya@user.com: rate_limit
+[2025-12-11T10:31:50.536Z] ERROR: Invalid or expired token
+[2025-12-11T10:32:06.653Z] ERROR: Invalid or expired token
+[2025-12-11T10:48:24.431Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T10:48:24.446Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T10:48:24.466Z] INFO: ✓ System settings already exist
+[2025-12-11T10:48:26.348Z] INFO: Mail service connection verified successfully
+[2025-12-11T10:54:43.711Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T10:54:43.723Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T10:54:43.741Z] INFO: ✓ System settings already exist
+[2025-12-11T10:54:45.782Z] INFO: Mail service connection verified successfully
+[2025-12-11T11:15:21.123Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:15:21.137Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:15:21.154Z] INFO: ✓ System settings already exist
+[2025-12-11T11:15:36.292Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:15:36.308Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:15:36.335Z] INFO: ✓ System settings already exist
+[2025-12-11T11:15:43.069Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:15:43.086Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:15:43.102Z] INFO: ✓ System settings already exist
+[2025-12-11T11:15:56.160Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:15:56.173Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:15:56.191Z] INFO: ✓ System settings already exist
+[2025-12-11T11:15:58.228Z] INFO: Mail service connection verified successfully
+[2025-12-11T11:45:13.645Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:45:13.769Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:45:13.784Z] INFO: ✓ System settings already exist
+[2025-12-11T11:45:15.633Z] INFO: Mail service connection verified successfully
+[2025-12-11T11:45:23.486Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:45:23.499Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:45:23.517Z] INFO: ✓ System settings already exist
+[2025-12-11T11:45:27.084Z] INFO: Mail service connection verified successfully
+[2025-12-11T11:45:38.519Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:45:38.531Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:45:38.550Z] INFO: ✓ System settings already exist
+[2025-12-11T11:45:42.515Z] INFO: Mail service connection verified successfully
+[2025-12-11T11:45:54.296Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:45:54.307Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:45:54.335Z] INFO: ✓ System settings already exist
+[2025-12-11T11:45:56.137Z] INFO: Mail service connection verified successfully
+[2025-12-11T11:46:23.668Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:46:23.681Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:46:23.699Z] INFO: ✓ System settings already exist
+[2025-12-11T11:46:25.553Z] INFO: Mail service connection verified successfully
+[2025-12-11T11:57:23.382Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T11:57:23.398Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T11:57:23.416Z] INFO: ✓ System settings already exist
+[2025-12-11T11:57:26.694Z] INFO: Mail service connection verified successfully
+[2025-12-11T12:33:09.934Z] ERROR: Invalid or expired token
+[2025-12-11T12:34:39.933Z] ERROR: Invalid or expired token
+[2025-12-11T12:34:45.449Z] ERROR: Invalid or expired token
+[2025-12-11T12:41:40.880Z] INFO: Category created: test
+[2025-12-11T12:43:17.536Z] INFO: Category 693abc04cbac6675bc645f2d deleted
+[2025-12-11T12:43:37.510Z] ERROR: Invalid or expired token
+[2025-12-11T12:50:30.457Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T12:50:30.468Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T12:50:30.486Z] INFO: ✓ System settings already exist
+[2025-12-11T12:50:34.714Z] INFO: Mail service connection verified successfully
+[2025-12-11T12:55:07.119Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T12:55:07.133Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T12:55:07.156Z] INFO: ✓ System settings already exist
+[2025-12-11T12:55:08.977Z] INFO: Mail service connection verified successfully
+[2025-12-11T12:55:14.984Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-11T12:55:14.999Z] INFO: 📦 MongoDB connected successfully
+[2025-12-11T12:55:15.015Z] INFO: ✓ System settings already exist
+[2025-12-11T12:55:16.858Z] INFO: Mail service connection verified successfully
+[2025-12-12T04:37:15.131Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-12T04:37:15.142Z] INFO: 📦 MongoDB connected successfully
+[2025-12-12T04:37:15.157Z] INFO: ✓ System settings already exist
+[2025-12-12T04:37:17.005Z] INFO: Mail service connection verified successfully
+[2025-12-12T05:09:58.695Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-12T05:09:58.710Z] INFO: 📦 MongoDB connected successfully
+[2025-12-12T05:09:58.733Z] INFO: ✓ System settings already exist
+[2025-12-12T05:10:00.821Z] INFO: Mail service connection verified successfully
+[2025-12-12T05:13:11.610Z] INFO: Rejection email sent to employee dhaval.soni@gmail.com
+[2025-12-12T05:14:06.657Z] ERROR: Invalid or expired token
+[2025-12-12T05:14:33.618Z] INFO: Approval email sent to employee naman@mathur.com
+[2025-12-23T05:39:08.607Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-23T05:39:08.617Z] INFO: 📦 MongoDB connected successfully
+[2025-12-23T05:39:08.641Z] INFO: ✓ System settings already exist
+[2025-12-23T05:39:10.574Z] INFO: Mail service connection verified successfully
+[2025-12-23T07:16:59.624Z] INFO: 🚀 Server is running at http://localhost:5000
+[2025-12-23T07:16:59.639Z] INFO: 📦 MongoDB connected successfully
+[2025-12-23T07:16:59.654Z] INFO: ✓ System settings already exist
+[2025-12-23T07:17:01.646Z] INFO: Mail service connection verified successfully
+[2025-12-23T12:32:57.455Z] INFO: 📦 MongoDB connected successfully
+[2025-12-23T12:32:57.607Z] INFO: ✓ System settings already exist
+[2025-12-23T12:32:59.553Z] INFO: Mail service connection verified successfully
+[2025-12-23T12:41:22.747Z] INFO: 📦 MongoDB connected successfully
+[2025-12-23T12:41:22.767Z] INFO: ✓ System settings already exist
+[2025-12-23T12:41:24.779Z] INFO: Mail service connection verified successfully
+[2025-12-24T05:33:24.416Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:33:24.488Z] INFO: ✓ Default system settings seeded successfully
+[2025-12-24T05:34:17.397Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:34:17.401Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:34:17.425Z] INFO: ✓ System settings already exist
+[2025-12-24T05:34:32.762Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:34:32.765Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:34:32.776Z] INFO: ✓ System settings already exist
+[2025-12-24T05:34:59.717Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:34:59.721Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:34:59.731Z] INFO: ✓ System settings already exist
+[2025-12-24T05:35:18.686Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:35:18.689Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:35:18.699Z] INFO: ✓ System settings already exist
+[2025-12-24T05:36:11.459Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:36:11.462Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:36:11.473Z] INFO: ✓ System settings already exist
+[2025-12-24T05:37:26.921Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:37:26.924Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:37:26.934Z] INFO: ✓ System settings already exist
+[2025-12-24T05:46:26.553Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:46:26.561Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:46:26.574Z] INFO: ✓ System settings already exist
+[2025-12-24T05:47:14.884Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:47:14.888Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:47:14.900Z] INFO: ✓ System settings already exist
+[2025-12-24T05:47:27.964Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:47:28.072Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:47:28.086Z] INFO: ✓ System settings already exist
+[2025-12-24T05:48:06.370Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T05:48:06.376Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T05:48:06.388Z] INFO: ✓ System settings already exist
+[2025-12-24T06:03:06.557Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:03:06.564Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:03:06.574Z] INFO: ✓ System settings already exist
+[2025-12-24T06:05:51.888Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:05:51.892Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:05:51.904Z] INFO: ✓ System settings already exist
+[2025-12-24T06:06:09.005Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:06:09.008Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:06:09.017Z] INFO: ✓ System settings already exist
+[2025-12-24T06:10:03.632Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:10:03.635Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:10:03.645Z] INFO: ✓ System settings already exist
+[2025-12-24T06:10:28.764Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:10:28.768Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:10:28.777Z] INFO: ✓ System settings already exist
+[2025-12-24T06:12:28.377Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:12:28.381Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:12:28.390Z] INFO: ✓ System settings already exist
+[2025-12-24T06:23:10.915Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:23:10.918Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:23:10.930Z] INFO: ✓ System settings already exist
+[2025-12-24T06:23:33.316Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:23:33.319Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:23:33.331Z] INFO: ✓ System settings already exist
+[2025-12-24T06:25:12.331Z] ERROR: Email not verified
+[2025-12-24T06:25:42.409Z] ERROR: Email not verified
+[2025-12-24T06:25:47.539Z] ERROR: Unauthorized
+[2025-12-24T06:26:23.250Z] ERROR: Cannot GET /api/v1/auth/register
+[2025-12-24T06:34:21.890Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:34:21.894Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:34:21.905Z] INFO: ✓ System settings already exist
+[2025-12-24T06:36:35.923Z] ERROR: Email not verified
+[2025-12-24T06:37:35.101Z] ERROR: Cannot GET /api/v1/auth/test/verify/verify@example.com
+[2025-12-24T06:38:38.640Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:38:38.644Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:38:38.655Z] INFO: ✓ System settings already exist
+[2025-12-24T06:38:50.776Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:38:50.780Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:38:50.791Z] INFO: ✓ System settings already exist
+[2025-12-24T06:39:50.010Z] ERROR: Forbidden resource
+[2025-12-24T06:41:19.434Z] ERROR: Bad Request Exception
+[2025-12-24T06:41:40.840Z] ERROR: Cannot GET /api/v1/expenses
+[2025-12-24T06:42:18.440Z] ERROR: Forbidden resource
+[2025-12-24T06:42:48.055Z] ERROR: invalid input value for enum expenses_status_enum: "SUBMIT"
+[2025-12-24T06:43:24.121Z] ERROR: Cannot PATCH /api/v1/expenses/852f0242-16ff-4ddc-a937-d9f896a91461/approve
+[2025-12-24T06:43:41.095Z] ERROR: Not your expense to approve
+[2025-12-24T06:44:01.099Z] ERROR: Not your expense to approve
+[2025-12-24T06:44:07.910Z] ERROR: Bad Request Exception
+[2025-12-24T06:44:33.141Z] ERROR: Not your expense to approve
+[2025-12-24T06:44:57.417Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:44:57.420Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:44:57.430Z] INFO: ✓ System settings already exist
+[2025-12-24T06:45:26.446Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:45:26.450Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:45:26.460Z] INFO: ✓ System settings already exist
+[2025-12-24T06:52:56.502Z] ERROR: Bad Request Exception
+[2025-12-24T06:53:00.443Z] ERROR: Bad Request Exception
+[2025-12-24T06:53:05.284Z] ERROR: Bad Request Exception
+[2025-12-24T06:53:09.995Z] ERROR: operator does not exist: character varying = uuid
+[2025-12-24T06:53:37.916Z] ERROR: operator does not exist: character varying = uuid
+[2025-12-24T06:53:51.990Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:53:51.998Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:53:52.018Z] INFO: ✓ System settings already exist
+[2025-12-24T06:53:58.854Z] ERROR: invalid input syntax for type uuid: "nonexistent-id"
+[2025-12-24T06:54:18.501Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:54:18.505Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:54:18.519Z] INFO: ✓ System settings already exist
+[2025-12-24T06:54:26.550Z] ERROR: Expense not found
+[2025-12-24T06:57:35.694Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:57:35.697Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:57:35.707Z] INFO: ✓ System settings already exist
+[2025-12-24T06:57:53.947Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:57:53.950Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:57:53.959Z] INFO: ✓ System settings already exist
+[2025-12-24T06:58:53.671Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:58:53.674Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:58:53.685Z] INFO: ✓ System settings already exist
+[2025-12-24T06:59:29.900Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T06:59:29.903Z] INFO: 📦 MongoDB connected successfully
+[2025-12-24T06:59:29.912Z] INFO: ✓ System settings already exist
+[2025-12-24T07:05:46.788Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T07:09:09.761Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T08:56:22.060Z] ERROR: Mail service connection failed: connect ECONNREFUSED 127.0.0.1:587
+[2025-12-24T09:00:18.979Z] ERROR: Email not verified
+[2025-12-24T09:07:11.647Z] INFO: Mail service connection verified successfully
+[2025-12-24T09:07:15.363Z] ERROR: Cannot read properties of undefined (reading 'id')
+[2025-12-24T09:07:28.392Z] ERROR: Email already exists
+[2025-12-24T09:08:02.350Z] ERROR: Cannot read properties of undefined (reading 'id')
+[2025-12-24T09:08:51.562Z] ERROR: Email already exists
+[2025-12-24T09:09:01.086Z] ERROR: Cannot read properties of undefined (reading 'id')
+[2025-12-24T09:09:26.046Z] ERROR: Cannot read properties of undefined (reading 'id')
+[2025-12-24T09:09:42.167Z] ERROR: Cannot read properties of undefined (reading 'id')
+[2025-12-24T09:10:59.257Z] INFO: Mail service connection verified successfully
+[2025-12-24T09:11:05.534Z] ERROR: Email already exists
+[2025-12-24T09:11:16.398Z] INFO: Verification email sent to emailsuccesstest@example.com
+[2025-12-24T09:17:21.433Z] INFO: Mail service connection verified successfully
+[2025-12-24T09:17:28.272Z] ERROR: Bad Request Exception
+[2025-12-24T09:17:35.709Z] ERROR: Bad Request Exception
+[2025-12-24T09:17:46.929Z] ERROR: Email already exists
+[2025-12-24T09:17:55.161Z] ERROR: Email already exists
+[2025-12-24T09:18:17.932Z] ERROR: Bad Request Exception
+[2025-12-24T09:21:50.975Z] ERROR: Employee has no assigned manager
+[2025-12-24T09:21:55.243Z] ERROR: Email already exists
+[2025-12-24T09:22:04.538Z] INFO: Verification email sent to finance@example.com
+[2025-12-24T09:22:14.277Z] ERROR: Email already exists
+[2025-12-24T09:22:32.962Z] INFO: Verification email sent to systemadmin@example.com
+[2025-12-24T09:22:40.580Z] ERROR: Email not verified
+[2025-12-24T09:23:13.722Z] ERROR: Forbidden resource
+[2025-12-24T09:23:19.550Z] ERROR: Email not verified
+[2025-12-24T09:24:22.363Z] ERROR: Forbidden resource
+[2025-12-24T09:24:25.124Z] ERROR: column "totalamount" does not exist
+[2025-12-24T09:25:02.239Z] ERROR: column "totalamount" does not exist
+[2025-12-24T09:25:30.440Z] INFO: Mail service connection verified successfully
+[2025-12-24T09:25:36.324Z] ERROR: zero-length delimited identifier at or near """"
+[2025-12-24T09:26:27.321Z] INFO: Mail service connection verified successfully
+[2025-12-24T09:26:34.844Z] ERROR: column "totalamount" does not exist
+[2025-12-24T09:27:33.425Z] INFO: Mail service connection verified successfully
+[2025-12-24T09:27:42.349Z] ERROR: column "totalamount" does not exist
+[2025-12-24T09:30:26.700Z] INFO: Mail service connection verified successfully
+[2025-12-24T09:30:49.382Z] INFO: Verification email sent to financeuser@example.com
+[2025-12-24T09:31:25.384Z] ERROR: Forbidden resource
+[2025-12-24T09:31:36.626Z] ERROR: Cannot POST /api/v1/finance/approve/997d8294-b715-431e-9e36-2cbeafe2ac53
+[2025-12-24T09:32:00.717Z] ERROR: Bad Request Exception
+[2025-12-24T09:33:06.530Z] ERROR: Cannot GET /api/v1/approvals/pending
+[2025-12-24T09:33:20.184Z] ERROR: Unauthorized
+[2025-12-24T09:33:20.976Z] ERROR: Unauthorized
+[2025-12-24T09:33:25.695Z] ERROR: Invalid credentials
+[2025-12-24T09:33:28.363Z] ERROR: Email not verified
+[2025-12-24T09:36:14.937Z] ERROR: Unauthorized
+[2025-12-24T09:36:42.549Z] ERROR: Email not verified
+[2025-12-24T09:36:44.687Z] ERROR: Unauthorized
+[2025-12-24T09:36:56.167Z] ERROR: Invalid credentials
+[2025-12-24T09:37:14.576Z] ERROR: Unauthorized
+[2025-12-24T09:37:23.461Z] ERROR: Invalid credentials
+[2025-12-24T09:37:29.448Z] ERROR: Cannot GET /api/v1/dashboard/admin
+[2025-12-24T09:49:31.048Z] INFO: Mail service connection verified successfully
+[2025-12-24T09:49:40.357Z] ERROR: Cannot GET /api/v1/dashboard/admin
+[2025-12-24T09:50:04.782Z] ERROR: Unauthorized
+[2025-12-24T09:50:19.252Z] ERROR: Cannot GET /api/v1/dashboard/admin
+[2025-12-24T09:53:25.000Z] ERROR: Cannot GET /api/v1/dashboard/admin
+[2025-12-24T09:54:24.536Z] ERROR: Cannot GET /api/v1/dashboard/admin
+[2025-12-24T09:56:27.685Z] ERROR: Cannot GET /api/v1/dashboard/admin
+[2025-12-24T09:58:01.856Z] INFO: Mail service connection verified successfully
+[2025-12-24T09:58:27.995Z] ERROR: Unauthorized
+[2025-12-24T09:58:54.046Z] ERROR: invalid input value for enum expenses_status_enum: "APPROVED"
+[2025-12-24T09:59:02.644Z] ERROR: invalid input value for enum expenses_status_enum: "APPROVED"
+[2025-12-24T09:59:42.347Z] ERROR: invalid input value for enum expenses_status_enum: "APPROVED"
+[2025-12-24T10:00:34.382Z] ERROR: Unauthorized
+[2025-12-24T10:00:48.222Z] ERROR: invalid input value for enum expenses_status_enum: "APPROVED"
+[2025-12-24T10:01:43.087Z] ERROR: Unauthorized
+[2025-12-24T10:02:14.071Z] INFO: Mail service connection verified successfully
+[2025-12-24T10:02:22.657Z] ERROR: Unauthorized
+[2025-12-24T10:02:26.138Z] ERROR: Unauthorized
+[2025-12-24T10:02:32.691Z] ERROR: Unauthorized
+[2025-12-24T10:02:38.148Z] ERROR: Unauthorized
+[2025-12-24T10:02:46.338Z] ERROR: Relation with property path category in entity was not found.
+[2025-12-24T10:03:25.118Z] ERROR: Unauthorized
+[2025-12-24T10:03:36.287Z] ERROR: Relation with property path category in entity was not found.
+[2025-12-24T10:05:06.157Z] INFO: Mail service connection verified successfully
+[2025-12-24T10:05:41.150Z] ERROR: Unauthorized
+[2025-12-24T10:06:51.187Z] ERROR: Unauthorized
+[2025-12-24T10:06:52.880Z] ERROR: Unauthorized
+[2025-12-24T10:07:22.877Z] ERROR: Unauthorized
+[2025-12-24T10:07:32.672Z] ERROR: Bad Request Exception
+[2025-12-24T10:07:52.877Z] ERROR: Unauthorized
+[2025-12-24T10:08:22.880Z] ERROR: Unauthorized
+[2025-12-24T10:08:47.421Z] ERROR: Bad Request Exception
+[2025-12-24T10:08:52.879Z] ERROR: Unauthorized
+[2025-12-24T10:09:10.699Z] INFO: Verification email sent to smit@test.com
+[2025-12-24T10:09:21.724Z] ERROR: Bad Request Exception
+[2025-12-24T10:09:22.880Z] ERROR: Unauthorized
+[2025-12-24T10:09:52.880Z] ERROR: Unauthorized
+[2025-12-24T10:10:22.879Z] ERROR: Unauthorized
+[2025-12-24T10:15:05.199Z] INFO: Mail service connection verified successfully
+[2025-12-24T10:15:10.483Z] ERROR: Unauthorized
+[2025-12-24T10:15:40.475Z] ERROR: Unauthorized
+[2025-12-24T10:16:10.474Z] ERROR: Unauthorized
+[2025-12-24T10:16:40.475Z] ERROR: Unauthorized
+[2025-12-24T10:17:10.473Z] ERROR: Unauthorized
+[2025-12-24T10:17:40.472Z] ERROR: Unauthorized
+[2025-12-24T10:18:10.473Z] ERROR: Unauthorized
+[2025-12-24T10:18:40.473Z] ERROR: Unauthorized
+[2025-12-24T10:19:10.473Z] ERROR: Unauthorized
+[2025-12-24T10:20:24.282Z] INFO: Mail service connection verified successfully
+[2025-12-24T10:20:34.967Z] ERROR: Unauthorized
+[2025-12-24T10:20:52.454Z] ERROR: Unauthorized
+[2025-12-24T10:21:01.927Z] ERROR: Unauthorized
+[2025-12-24T10:21:05.076Z] ERROR: Unauthorized
+[2025-12-24T10:21:22.455Z] ERROR: Unauthorized
+[2025-12-24T10:21:35.078Z] ERROR: Unauthorized
+[2025-12-24T10:21:52.455Z] ERROR: Unauthorized
+[2025-12-24T10:22:05.079Z] ERROR: Unauthorized
+[2025-12-24T10:22:10.954Z] INFO: Verification email sent to aashu@gmail.com
+[2025-12-24T10:22:22.456Z] ERROR: Unauthorized
+[2025-12-24T10:22:35.078Z] ERROR: Unauthorized
+[2025-12-24T10:23:05.363Z] INFO: Mail service connection verified successfully
+[2025-12-24T10:23:33.903Z] ERROR: Unauthorized
+[2025-12-24T10:23:36.480Z] ERROR: Unauthorized
+[2025-12-24T10:24:03.896Z] ERROR: Unauthorized
+[2025-12-24T10:24:33.897Z] ERROR: Unauthorized
+[2025-12-24T10:24:48.047Z] ERROR: Unauthorized
+[2025-12-24T10:24:48.094Z] ERROR: Unauthorized
+[2025-12-24T10:24:48.108Z] ERROR: Unauthorized
+[2025-12-24T10:25:18.048Z] ERROR: Unauthorized
+[2025-12-24T10:25:48.049Z] ERROR: Unauthorized
+[2025-12-24T10:25:58.463Z] ERROR: Unauthorized
+[2025-12-24T10:26:28.466Z] ERROR: Unauthorized
+[2025-12-24T10:26:40.905Z] ERROR: Unauthorized
+[2025-12-24T10:26:58.467Z] ERROR: Unauthorized
+[2025-12-24T10:27:28.465Z] ERROR: Unauthorized
+[2025-12-24T10:27:58.467Z] ERROR: Unauthorized
+[2025-12-24T10:28:28.471Z] ERROR: Unauthorized
+[2025-12-24T10:28:58.482Z] ERROR: Unauthorized
+[2025-12-24T10:29:02.912Z] ERROR: Unauthorized
+[2025-12-24T10:29:02.952Z] ERROR: Unauthorized
+[2025-12-24T10:29:03.022Z] ERROR: Unauthorized
+[2025-12-24T10:29:03.805Z] ERROR: Unauthorized
+[2025-12-24T10:29:03.824Z] ERROR: Unauthorized
+[2025-12-24T10:29:03.860Z] ERROR: Unauthorized
+[2025-12-24T10:29:08.991Z] ERROR: Unauthorized
+[2025-12-24T10:29:09.023Z] ERROR: Unauthorized
+[2025-12-24T10:29:13.441Z] ERROR: Unauthorized
+[2025-12-24T10:29:13.458Z] ERROR: Unauthorized
+[2025-12-24T10:29:32.270Z] ERROR: Unauthorized
+[2025-12-24T10:29:32.284Z] ERROR: Unauthorized
+[2025-12-24T10:29:49.107Z] ERROR: Unauthorized
+[2025-12-24T10:29:49.117Z] ERROR: Unauthorized
+[2025-12-24T10:31:04.273Z] INFO: Mail service connection verified successfully
+[2025-12-24T10:32:16.574Z] INFO: Verification email sent to aashu1@gmail.com
+[2025-12-24T10:32:52.262Z] ERROR: Email not verified
+[2025-12-24T10:35:27.443Z] INFO: Verification email sent to testuser@example.com
+[2025-12-24T10:36:07.683Z] INFO: Verification email sent to testuser2@example.com
+[2025-12-24T10:37:11.584Z] ERROR: Email sending failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-24T10:37:11.584Z] ERROR: Failed to send verification email to aaa@gmail.com: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-24T10:39:16.624Z] ERROR: Email sending failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-24T10:39:16.625Z] ERROR: Failed to send verification email to smit1@test.com: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-24T10:39:45.290Z] ERROR: Unauthorized
+[2025-12-24T10:40:15.288Z] ERROR: Unauthorized
+[2025-12-24T10:40:30.505Z] ERROR: Unauthorized
+[2025-12-24T10:42:57.200Z] ERROR: Unauthorized
+[2025-12-24T10:43:11.821Z] ERROR: Unauthorized
+[2025-12-24T10:43:18.761Z] ERROR: Email not verified
+[2025-12-24T10:43:24.268Z] ERROR: Email already exists
+[2025-12-24T10:44:23.010Z] ERROR: Cannot GET /api/v1/admin/categories
+[2025-12-24T10:44:56.952Z] ERROR: Cannot GET /api/v1/admin/categories
+[2025-12-24T10:44:56.955Z] ERROR: Cannot GET /api/v1/policies
+[2025-12-24T10:45:11.192Z] ERROR: Unauthorized
+[2025-12-24T10:45:19.220Z] ERROR: Email not verified
+[2025-12-24T10:45:32.173Z] ERROR: Unauthorized
+[2025-12-24T10:45:51.167Z] ERROR: Invalid credentials
+[2025-12-24T10:47:13.179Z] ERROR: Cannot POST /api/v1/policies/reset
+[2025-12-24T10:48:05.384Z] ERROR: Cannot GET /api/v1/admin/categories
+[2025-12-24T10:48:17.900Z] ERROR: Cannot GET /api/v1/admin/categories
+[2025-12-24T10:51:12.865Z] ERROR: Cannot GET /api/v1/policies
+[2025-12-24T10:51:30.133Z] ERROR: Cannot GET /api/v1/policies
+[2025-12-24T10:51:39.475Z] ERROR: Cannot GET /api/v1/policies
+[2025-12-24T10:51:59.387Z] ERROR: Cannot GET /api/v1/policies
+[2025-12-24T10:52:08.326Z] ERROR: Cannot GET /api/v1/policies
+[2025-12-24T10:52:45.476Z] ERROR: Cannot GET /api/v1/policies
+[2025-12-24T10:53:52.372Z] ERROR: Cannot GET /api/v1/policies
+[2025-12-24T10:54:14.581Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-24T11:45:19.772Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-24T11:59:24.180Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-24T11:59:36.345Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T11:59:42.780Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T11:59:50.557Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T12:00:12.056Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T12:00:28.404Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T12:00:32.962Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T12:00:39.636Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T12:01:01.255Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T12:01:17.917Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T12:01:25.521Z] ERROR: column distinctAlias.user_id does not exist
+[2025-12-24T12:01:47.521Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-24T12:03:46.925Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T04:17:51.365Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T05:13:11.898Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing

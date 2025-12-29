@@ -1,0 +1,10 @@
+@if (isAuthRoute()) {
+  <router-outlet></router-outlet>
+} @else {
+  <app-sidebar></app-sidebar>
+  <app-topbar></app-topbar>
+  <main class="ml-64 mt-16 p-6">
+    <router-outlet></router-outlet>
+  </main>
+}
+<app-toast></app-toast>

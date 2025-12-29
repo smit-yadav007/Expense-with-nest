@@ -1,0 +1,74 @@
+<div
+  class="flex items-center justify-between p-4 border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all duration-300"
+>
+  <div class="flex items-center space-x-4">
+    @if (isImageFile(file().fileName)) {
+      <img
+        [src]="file().url"
+        [alt]="file().fileName"
+        class="{{
+          getSizeClasses()
+        }} object-cover rounded cursor-pointer hover:scale-105 transition-transform"
+        (click)="openFile()"
+      />
+    } @else if (isPdfFile(file().fileName)) {
+      <div
+        class="{{
+          getSizeClasses()
+        }} bg-red-50 rounded flex items-center justify-center hover:bg-red-100 transition-colors cursor-pointer"
+        (click)="openFile()"
+      >
+        <svg class="h-8 w-8 text-red-600" fill="currentColor" viewBox="0 0 20 20">
+          <path
+            fill-rule="evenodd"
+            d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4z"
+            clip-rule="evenodd"
+          />
+        </svg>
+      </div>
+    } @else {
+      <div
+        class="{{
+          getSizeClasses()
+        }} bg-gray-50 rounded flex items-center justify-center hover:bg-gray-100 transition-colors cursor-pointer"
+        (click)="openFile()"
+      >
+        <svg class="h-8 w-8 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z" clip-rule="evenodd" />
+          <path
+            fill-rule="evenodd"
+            d="M4 5a2 2 0 012-2v1a1 1 0 102 0V3h4v1a1 1 0 102 0V3a2 2 0 00-2 2H6a2 2 0 00-2 2v6a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-1a1 1 0 100 2h1v6H6V7z"
+            clip-rule="evenodd"
+          />
+        </svg>
+      </div>
+    }
+    <div>
+      <p
+        class="font-medium text-gray-900 cursor-pointer hover:text-blue-600 transition-colors"
+        (click)="openFile()"
+      >
+        {{ file().fileName }}
+      </p>
+      @if (file().fileSize) {
+        <p class="text-sm text-gray-500">{{ formatFileSize(file().fileSize!) }}</p>
+      }
+    </div>
+  </div>
+  @if (showDownload()) {
+    <button
+      (click)="openFile()"
+      class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors flex items-center space-x-2"
+    >
+      <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+        />
+      </svg>
+      <span>Download</span>
+    </button>
+  }
+</div>

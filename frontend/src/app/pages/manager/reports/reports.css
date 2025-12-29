@@ -1,0 +1,121 @@
+/* Manager Reports Styles */
+.approval-time-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.employee-breakdown-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.employee-card {
+  transition: all 0.3s ease;
+  border-left: 4px solid #3b82f6;
+}
+
+.employee-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.progress-bar {
+  transition: width 0.5s ease-in-out;
+}
+
+.category-rank {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.summary-card-manager {
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.summary-card-manager:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.summary-card-manager:nth-child(1) {
+  border-left-color: #3b82f6;
+}
+
+.summary-card-manager:nth-child(2) {
+  border-left-color: #8b5cf6;
+}
+
+.summary-card-manager:nth-child(3) {
+  border-left-color: #10b981;
+}
+
+.summary-card-manager:nth-child(4) {
+  border-left-color: #06b6d4;
+}
+
+.summary-card-manager:nth-child(5) {
+  border-left-color: #f59e0b;
+}
+
+/* Table hover effects */
+.manager-table-row {
+  transition: background-color 0.15s ease-in-out;
+}
+
+.manager-table-row:hover {
+  background-color: #f9fafb;
+}
+
+/* Approval time metrics */
+.approval-metric {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.approval-metric:last-child {
+  border-bottom: none;
+}
+
+.metric-value {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.metric-label {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .employee-breakdown-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-cards-manager {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-break {
+    page-break-before: always;
+  }
+}

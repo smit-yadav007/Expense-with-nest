@@ -1,0 +1,133 @@
+<div
+  class="min-h-screen bg-linear-to-br from-slate-50 via-white to-slate-100 flex items-center justify-center px-4"
+>
+  <div class="max-w-2xl w-full text-center">
+    <!-- 404 Animation Container -->
+    <div class="relative mb-8">
+      <!-- Background Glow -->
+      <div class="absolute inset-0 flex items-center justify-center">
+        <div class="w-64 h-64 bg-indigo-500/10 rounded-full blur-3xl animate-pulse"></div>
+      </div>
+
+      <!-- 404 Text -->
+      <div class="relative z-10">
+        <h1
+          class="text-9xl font-bold bg-linear-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent animate-bounce"
+        >
+          404
+        </h1>
+      </div>
+
+      <!-- Floating Elements -->
+      <div
+        class="absolute top-0 left-1/4 w-8 h-8 bg-indigo-400 rounded-full animate-float opacity-60"
+      ></div>
+      <div
+        class="absolute top-8 right-1/4 w-6 h-6 bg-purple-400 rounded-full animate-float-delayed opacity-60"
+      ></div>
+      <div
+        class="absolute bottom-4 left-1/3 w-4 h-4 bg-pink-400 rounded-full animate-float opacity-60"
+      ></div>
+    </div>
+
+    <!-- Content -->
+    <div class="space-y-6">
+      <!-- Error Message -->
+      <div class="space-y-2">
+        <h2 class="text-3xl font-bold text-slate-900 mb-2">Oops! Page Not Found</h2>
+        <p class="text-lg text-slate-600 max-w-md mx-auto">
+          The page you're looking for seems to have vanished into the digital void. Don't worry,
+          even the best explorers get lost sometimes!
+        </p>
+      </div>
+
+      <!-- Illustration -->
+      <div class="relative my-8">
+        <div class="w-48 h-48 mx-auto relative">
+          <!-- Document Icon -->
+          <div
+            class="absolute inset-0 bg-linear-to-r from-slate-100 to-slate-200 rounded-2xl shadow-xl transform rotate-6 hover:rotate-3 transition-transform duration-300"
+          >
+            <div
+              class="absolute inset-4 bg-white rounded-xl shadow-inner flex items-center justify-center"
+            >
+              <svg
+                class="w-16 h-16 text-slate-400"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Question Mark -->
+          <div
+            class="absolute -top-2 -right-2 w-12 h-12 bg-linear-to-r from-red-500 to-pink-500 rounded-full flex items-center justify-center shadow-lg animate-pulse"
+          >
+            <span class="text-white font-bold text-xl">?</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <button
+          (click)="goHome()"
+          class="group relative px-8 py-4 bg-linear-to-r from-indigo-500 via-purple-500 to-pink-500 text-white font-semibold rounded-xl hover:from-indigo-600 hover:via-purple-600 hover:to-pink-600 transform transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-indigo-500/25 overflow-hidden"
+        >
+          <div
+            class="absolute inset-0 bg-linear-to-r from-indigo-600 via-purple-600 to-pink-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"
+          ></div>
+          <div class="relative z-10 flex items-center space-x-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+              ></path>
+            </svg>
+            <span>Go Home</span>
+          </div>
+        </button>
+
+        <button
+          (click)="goBack()"
+          class="group px-8 py-4 bg-white text-slate-700 font-semibold rounded-xl border-2 border-slate-200 hover:border-indigo-300 hover:text-indigo-600 transform transition-all duration-300 hover:scale-105 hover:shadow-lg"
+        >
+          <div class="flex items-center space-x-2">
+            <svg
+              class="w-5 h-5 transform transition-transform duration-300 group-hover:-translate-x-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M10 19l-7-7m0 0l7-7m-7 7h18"
+              ></path>
+            </svg>
+            <span>Go Back</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Help Text -->
+      <div class="mt-8 p-4 bg-slate-50 rounded-xl border border-slate-200/50">
+        <p class="text-sm text-slate-600">
+          <span class="font-medium">Lost?</span> Check the URL or try navigating from the home page.
+          If you believe this is an error, contact your system administrator.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,214 @@
+<div class="min-h-screen bg-gray-50 p-6">
+  <div class="max-w-7xl mx-auto">
+    <!-- Header -->
+    <div class="mb-8">
+      <h1 class="text-3xl font-bold text-gray-900 mb-2">Assign Manager</h1>
+      <p class="text-gray-600">Assign or update managers for employees</p>
+    </div>
+
+    <!-- Assignment Section -->
+    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+      <h2 class="text-xl font-semibold text-gray-900 mb-2">Quick Assignment</h2>
+      <p class="text-gray-600 mb-6">Assign managers to employees who currently don't have one</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Employee Selection -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">Select Employee</label>
+          <div class="relative">
+            <input
+              type="text"
+              placeholder="Search employees..."
+              class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+              (input)="onEmployeeSearch($event)"
+            />
+          </div>
+
+          <!-- Employee List -->
+          <div class="mt-3 max-h-48 overflow-y-auto border border-gray-200 rounded-lg">
+            @if (loading()) {
+              <div class="p-4 text-center text-gray-500">
+                <div
+                  class="animate-spin rounded-full h-6 w-6 border-b-2 border-indigo-500 mx-auto"
+                ></div>
+                Loading employees...
+              </div>
+            } @else if (employees().length === 0) {
+              <div class="p-4 text-center text-gray-500">No employees found</div>
+            } @else {
+              <div class="divide-y divide-gray-200">
+                @for (employee of employees(); track employee._id) {
+                  <div
+                    class="p-3 hover:bg-gray-50 cursor-pointer transition-colors"
+                    [class.bg-indigo-50]="selectedEmployee()?._id === employee._id"
+                    (click)="selectEmployee(employee)"
+                  >
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <div class="font-medium text-gray-900">{{ employee.fullName }}</div>
+                        <div class="text-sm text-gray-500">{{ employee.email }}</div>
+                        <div class="flex items-center gap-2 mt-1">
+                          <span class="text-xs px-2 py-1 bg-gray-100 text-gray-800 rounded-full">
+                            {{ employee.employeeId || 'No ID' }}
+                          </span>
+                          <span [class]="getDepartmentBadgeClass(employee.department)">
+                            {{ employee.department || 'No Department' }}
+                          </span>
+                        </div>
+                      </div>
+                      <div
+                        class="w-4 h-4 rounded-full border-2 border-indigo-500"
+                        [class.bg-indigo-500]="selectedEmployee()?._id === employee._id"
+                      ></div>
+                    </div>
+                  </div>
+                }
+              </div>
+            }
+          </div>
+        </div>
+
+        <!-- Manager Selection -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">Select Manager</label>
+          <div class="relative">
+            <input
+              type="text"
+              placeholder="Search managers..."
+              class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+              (input)="onManagerSearch($event)"
+            />
+          </div>
+
+          <!-- Manager List -->
+          <div class="mt-3 max-h-48 overflow-y-auto border border-gray-200 rounded-lg">
+            @if (managers().length === 0) {
+              <div class="p-4 text-center text-gray-500">No managers found</div>
+            } @else {
+              <div class="divide-y divide-gray-200">
+                @for (manager of getFilteredManagers(); track manager._id) {
+                  <div
+                    class="p-3 hover:bg-gray-50 cursor-pointer transition-colors"
+                    [class.bg-indigo-50]="selectedManager()?._id === manager._id"
+                    (click)="selectManager(manager)"
+                  >
+                    <div class="flex items-center justify-between">
+                      <div>
+                        <div class="font-medium text-gray-900">{{ manager.fullName }}</div>
+                        <div class="text-sm text-gray-500">{{ manager.email }}</div>
+                        <div class="flex items-center gap-2 mt-1">
+                          <span class="text-xs px-2 py-1 bg-gray-100 text-gray-800 rounded-full">
+                            {{ manager.employeeId || 'No ID' }}
+                          </span>
+                          <span [class]="getDepartmentBadgeClass(manager.department)">
+                            {{ manager.department || 'No Department' }}
+                          </span>
+                        </div>
+                      </div>
+                      <div
+                        class="w-4 h-4 rounded-full border-2 border-indigo-500"
+                        [class.bg-indigo-500]="selectedManager()?._id === manager._id"
+                      ></div>
+                    </div>
+                  </div>
+                }
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="mt-6 flex justify-end space-x-3">
+        <button
+          type="button"
+          class="px-4 py-2 text-gray-700 bg-gray-100 border border-gray-300 rounded-lg hover:bg-gray-200 transition-colors"
+          (click)="clearSelection()"
+        >
+          Clear Selection
+        </button>
+        <button
+          type="button"
+          class="px-6 py-2 text-white bg-indigo-600 border border-indigo-600 rounded-lg hover:bg-indigo-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+          [disabled]="!selectedEmployee() || !selectedManager() || updating()"
+          (click)="assignManager()"
+        >
+          @if (updating()) {
+            <div class="flex items-center">
+              <div class="animate-spin rounded-full h-4 w-4 border-b-2 border-white mr-2"></div>
+              Assigning...
+            </div>
+          } @else {
+            Assign Manager
+          }
+        </button>
+      </div>
+    </div>
+
+    <!-- Current Assignments Table -->
+    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+      <div class="flex items-center justify-between mb-6">
+        <div>
+          <h2 class="text-xl font-semibold text-gray-900 mb-1">Employees Needing Managers</h2>
+          <p class="text-gray-600 text-sm">Employees who currently don't have a manager assigned</p>
+        </div>
+        <div class="flex items-center space-x-3">
+          <select
+            class="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+            (change)="onDepartmentChange($event)"
+          >
+            @for (dept of departments; track dept) {
+              <option [value]="dept" [selected]="selectedDepartment() === dept">
+                {{ dept }}
+              </option>
+            }
+          </select>
+        </div>
+      </div>
+
+      @if (loading()) {
+        <div class="text-center py-8">
+          <div class="animate-spin rounded-full h-8 w-8 border-b-2 border-indigo-500 mx-auto"></div>
+          <p class="text-gray-500 mt-2">Loading assignments...</p>
+        </div>
+      } @else if (employees().length === 0) {
+        <div class="text-center py-8 text-gray-500">
+          No employees found for the selected criteria.
+        </div>
+      } @else {
+        <div class="overflow-x-auto">
+          <table class="w-full">
+            <thead>
+              <tr class="border-b border-gray-200">
+                <th class="text-left py-3 px-4 font-medium text-gray-700">Employee</th>
+                <th class="text-left py-3 px-4 font-medium text-gray-700">Email</th>
+                <th class="text-left py-3 px-4 font-medium text-gray-700">Department</th>
+                <th class="text-left py-3 px-4 font-medium text-gray-700">Employee ID</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (employee of employees(); track employee._id) {
+                <tr class="border-b border-gray-100 hover:bg-gray-50">
+                  <td class="py-3 px-4">
+                    <div class="font-medium text-gray-900">{{ employee.fullName }}</div>
+                  </td>
+                  <td class="py-3 px-4 text-gray-600">{{ employee.email }}</td>
+                  <td class="py-3 px-4">
+                    <span [class]="getDepartmentBadgeClass(employee.department)">
+                      {{ employee.department || 'Not Assigned' }}
+                    </span>
+                  </td>
+                  <td class="py-3 px-4 text-gray-600">
+                    <span class="text-xs px-2 py-1 bg-gray-100 text-gray-800 rounded-full">
+                      {{ employee.employeeId || 'No ID' }}
+                    </span>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      }
+    </div>
+  </div>
+</div>
