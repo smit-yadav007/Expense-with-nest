@@ -1239,3 +1239,6 @@
 [2025-12-29T06:49:20.306Z] ERROR: Unauthorized
 [2025-12-29T06:51:25.643Z] ERROR: Cannot PATCH /api/v1/categories/3d5010d1-5dcd-4d8f-b00d-89661cd90764
 [2025-12-29T06:51:34.005Z] ERROR: Cannot PATCH /api/v1/categories/3d5010d1-5dcd-4d8f-b00d-89661cd90764
+[2025-12-29T06:56:14.352Z] ERROR: Cannot PATCH /api/v1/categories/f7fdcf95-1b31-420e-bb46-afd76f589245
+[2025-12-29T06:57:06.690Z] ERROR: Cannot PATCH /api/v1/categories/f7fdcf95-1b31-420e-bb46-afd76f589245
+[2025-12-29T06:57:47.270Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing

@@ -3,6 +3,7 @@ import {
   Get,
   Post,
   Put,
+  Patch,
   Delete,
   Param,
   Body,
@@ -65,6 +66,18 @@ export class CategoriesController {
   @Put(':id')
   @Roles(Role.ADMIN)
   async updateCategory(@Param('id') id: string, @Body() updateCategoryDto: UpdateCategoryDto) {
+    const category = await this.categoriesService.updateCategory(id, updateCategoryDto);
+    return {
+      success: true,
+      message: 'Category updated',
+      data: category,
+      error: null,
+    };
+  }
+
+  @Patch(':id')
+  @Roles(Role.ADMIN)
+  async patchCategory(@Param('id') id: string, @Body() updateCategoryDto: UpdateCategoryDto) {
     const category = await this.categoriesService.updateCategory(id, updateCategoryDto);
     return {
       success: true,
