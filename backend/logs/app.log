@@ -1214,3 +1214,28 @@
 [2025-12-29T05:39:45.544Z] ERROR: Cannot GET /api/v1/dashboard/employee
 [2025-12-29T05:39:48.187Z] ERROR: Cannot GET /api/v1/dashboard/employee
 [2025-12-29T05:46:50.449Z] ERROR: Cannot GET /api/v1/dashboard/employee
+[2025-12-29T06:44:37.975Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T06:45:01.793Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T06:45:04.726Z] ERROR: invalid input value for enum expenses_status_enum: "APPROVED"
+[2025-12-29T06:46:00.980Z] ERROR: Unauthorized
+[2025-12-29T06:46:07.629Z] ERROR: Invalid credentials
+[2025-12-29T06:46:13.487Z] ERROR: Email not verified
+[2025-12-29T06:46:18.302Z] ERROR: Email not verified
+[2025-12-29T06:46:21.367Z] ERROR: Email not verified
+[2025-12-29T06:46:30.979Z] ERROR: Unauthorized
+[2025-12-29T06:46:36.064Z] ERROR: Invalid credentials
+[2025-12-29T06:48:14.808Z] ERROR: User not found
+[2025-12-29T06:48:18.960Z] ERROR: User not found
+[2025-12-29T06:48:19.474Z] ERROR: User not found
+[2025-12-29T06:48:19.669Z] ERROR: User not found
+[2025-12-29T06:48:19.827Z] ERROR: User not found
+[2025-12-29T06:48:19.970Z] ERROR: User not found
+[2025-12-29T06:48:20.121Z] ERROR: User not found
+[2025-12-29T06:48:20.304Z] ERROR: User not found
+[2025-12-29T06:48:31.891Z] ERROR: Unauthorized
+[2025-12-29T06:48:50.306Z] ERROR: Unauthorized
+[2025-12-29T06:49:10.102Z] ERROR: Email sending failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T06:49:10.102Z] ERROR: Failed to send verification email to admin@test.com: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T06:49:20.306Z] ERROR: Unauthorized
+[2025-12-29T06:51:25.643Z] ERROR: Cannot PATCH /api/v1/categories/3d5010d1-5dcd-4d8f-b00d-89661cd90764
+[2025-12-29T06:51:34.005Z] ERROR: Cannot PATCH /api/v1/categories/3d5010d1-5dcd-4d8f-b00d-89661cd90764
