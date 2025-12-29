@@ -1192,3 +1192,25 @@
 [2025-12-24T12:03:46.925Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
 [2025-12-29T04:17:51.365Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
 [2025-12-29T05:13:11.898Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T05:24:36.903Z] ERROR: Unauthorized
+[2025-12-29T05:24:41.094Z] ERROR: Unauthorized
+[2025-12-29T05:25:06.903Z] ERROR: Unauthorized
+[2025-12-29T05:25:36.902Z] ERROR: Unauthorized
+[2025-12-29T05:26:06.902Z] ERROR: Unauthorized
+[2025-12-29T05:26:36.901Z] ERROR: Unauthorized
+[2025-12-29T05:26:39.931Z] ERROR: Email sending failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T05:26:39.931Z] ERROR: Failed to send verification email to new@user.com: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T05:27:07.177Z] ERROR: Unauthorized
+[2025-12-29T05:27:37.177Z] ERROR: Unauthorized
+[2025-12-29T05:28:08.698Z] ERROR: Unauthorized
+[2025-12-29T05:28:24.694Z] ERROR: Email not verified
+[2025-12-29T05:28:36.900Z] ERROR: Unauthorized
+[2025-12-29T05:29:06.900Z] ERROR: Unauthorized
+[2025-12-29T05:29:36.900Z] ERROR: Unauthorized
+[2025-12-29T05:30:06.902Z] ERROR: Unauthorized
+[2025-12-29T05:30:36.904Z] ERROR: Unauthorized
+[2025-12-29T05:31:06.901Z] ERROR: Unauthorized
+[2025-12-29T05:31:16.571Z] ERROR: Cannot GET /api/v1/dashboard/employee
+[2025-12-29T05:39:45.544Z] ERROR: Cannot GET /api/v1/dashboard/employee
+[2025-12-29T05:39:48.187Z] ERROR: Cannot GET /api/v1/dashboard/employee
+[2025-12-29T05:46:50.449Z] ERROR: Cannot GET /api/v1/dashboard/employee
