@@ -12,7 +12,12 @@ interface Expense {
   category: string;
   amount: number;
   currency: string;
-  employeeId: {
+  employee?: {
+    _id: string;
+    fullName: string;
+    employeeId: string;
+  };
+  employeeId?: {
     _id: string;
     fullName: string;
     employeeId: string;
@@ -86,15 +91,46 @@ export class PendingReimbursementsComponent implements OnInit {
 
     this.expenseService.getPendingFinanceExpenses(query).subscribe({
       next: (response) => {
-        //console.log('Pending finance expenses response:', response);
-        this.expenses.set(response.data.expenses || []);
-        this.totalExpenses.set(response.pagination?.total || 0);
+        console.log('Pending finance expenses response:', response);
+
+        // Validate response structure
+        if (!response || !response.data) {
+          console.error('Invalid response structure:', response);
+          this.showToast('Invalid response from server', 'error');
+          this.expenses.set([]);
+          this.totalExpenses.set(0);
+          this.loading.set(false);
+          return;
+        }
+
+        const expenses = response.data.expenses || [];
+        const pagination = response.data.pagination || {};
+
+        // Validate and sanitize expense data
+        const sanitizedExpenses = expenses.map((expense: any) => ({
+          ...expense,
+          title: expense.title || 'Untitled Expense',
+          category: expense.category || 'Uncategorized',
+          amount: expense.amount || 0,
+          currency: expense.currency || 'USD',
+          employee: expense.employee || null,
+          employeeId: expense.employeeId || null,
+          approvedBy: expense.approvedBy || null,
+          approvedOn: expense.approvedOn || null,
+        }));
+
+        this.expenses.set(sanitizedExpenses);
+        this.totalExpenses.set(pagination.total || 0);
         this.loading.set(false);
       },
       error: (error) => {
         console.error('Error fetching pending expenses:', error);
         this.loading.set(false);
-        this.showToast('Error loading pending expenses', 'error');
+        this.expenses.set([]);
+        this.totalExpenses.set(0);
+        const errorMessage =
+          error.error?.message || error.message || 'Error loading pending expenses';
+        this.showToast(errorMessage, 'error');
       },
     });
   }
@@ -246,5 +282,18 @@ export class PendingReimbursementsComponent implements OnInit {
   parseInt(value: string): number | null {
     const parsed = parseInt(value, 10);
     return isNaN(parsed) ? null : parsed;
+  }
+
+  // Helper methods to safely get employee data
+  getEmployeeName(expense: Expense): string {
+    return expense.employee?.fullName || expense.employeeId?.fullName || 'Unknown Employee';
+  }
+
+  getEmployeeInitials(expense: Expense): string {
+    const fullName = this.getEmployeeName(expense);
+    if (!fullName || fullName === 'Unknown Employee') {
+      return '?';
+    }
+    return fullName.charAt(0).toUpperCase();
   }
 }

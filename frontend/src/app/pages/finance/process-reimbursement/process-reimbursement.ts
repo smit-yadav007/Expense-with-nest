@@ -12,23 +12,62 @@ interface Expense {
   expenseId: string;
   title: string;
   category: string;
-  amount: number;
+  amount: number | string;
   currency: string;
-  employeeId: {
-    _id: string;
-    fullName: string;
-    employeeId: string;
-  };
-  managerId?: {
+  expenseDate: string;
+  vendor?: string;
+  paymentMethod?: string;
+  project?: string;
+  department?: string;
+  businessPurpose?: string;
+  notes?: string;
+  employee?: {
     _id: string;
     fullName: string;
     email: string;
+    role: string;
+    isVerified: boolean;
+    department: string;
+    employeeId: string;
+    reportingManagerId?: string;
+    createdAt?: any;
+    updatedAt?: any;
   };
-  approvedBy?: {
+  manager?: {
     _id: string;
     fullName: string;
+    email: string;
+    role: string;
+    isVerified: boolean;
+    department?: string;
+    employeeId: string;
+    reportingManagerId?: string;
+    createdAt?: any;
+    updatedAt?: any;
   };
-  approvedOn?: string;
+  finance?: {
+    _id: string;
+    fullName: string;
+    email: string;
+    role: string;
+    isVerified: boolean;
+    department: string;
+    employeeId: string;
+    reportingManagerId?: string;
+    createdAt?: any;
+    updatedAt?: any;
+  };
+  receipts?: Array<{
+    fileName: string;
+    fileSize: number;
+    fileType: string;
+  }>;
+  approvalTimeline?: Array<{
+    action: string;
+    by: string;
+    comment: string;
+    date: string;
+  }>;
   createdAt: string;
   status: string;
 }
@@ -65,7 +104,12 @@ export class ProcessReimbursementComponent implements OnInit, OnDestroy {
   title = computed(() =>
     this.isBatchProcess() ? 'Batch Process Reimbursements' : 'Process Reimbursement',
   );
-  totalAmount = computed(() => this.expenses().reduce((sum, exp) => sum + exp.amount, 0));
+  totalAmount = computed(() =>
+    this.expenses().reduce(
+      (sum, exp) => sum + (typeof exp.amount === 'string' ? parseFloat(exp.amount) : exp.amount),
+      0,
+    ),
+  );
 
   private routeSub: Subscription | null = null;
 
@@ -195,7 +239,7 @@ export class ProcessReimbursementComponent implements OnInit, OnDestroy {
     // Set paidAmount to the expense amount if not provided
     const finalPayload = {
       ...payload,
-      paidAmount: payload.paidAmount || this.expenses()[0].amount,
+      paidAmount: Number(payload.paidAmount || this.expenses()[0].amount),
     };
     this.expenseService.processReimbursementWithDetails(id, finalPayload).subscribe({
       next: (response) => {
@@ -254,11 +298,12 @@ export class ProcessReimbursementComponent implements OnInit, OnDestroy {
     return new Date(dateString).toLocaleDateString();
   }
 
-  formatAmount(amount: number): string {
+  formatAmount(amount: number | string, currency: string = 'USD'): string {
+    const numAmount = typeof amount === 'string' ? parseFloat(amount) : amount;
     return new Intl.NumberFormat('en-US', {
       style: 'currency',
-      currency: 'USD',
-    }).format(amount);
+      currency: currency === 'INR' ? 'INR' : 'USD',
+    }).format(numAmount);
   }
 
   getPaymentMethods(): Array<'Bank Transfer' | 'Cheque' | 'Cash'> {
@@ -286,9 +331,11 @@ export class ProcessReimbursementComponent implements OnInit, OnDestroy {
   private autoFillPaidAmount() {
     if (!this.isBatchProcess() && this.expenses().length > 0) {
       const expense = this.expenses()[0];
+      const amount =
+        typeof expense.amount === 'string' ? parseFloat(expense.amount) : expense.amount;
       this.form.update((current) => ({
         ...current,
-        paidAmount: expense.amount,
+        paidAmount: amount,
       }));
     }
   }
