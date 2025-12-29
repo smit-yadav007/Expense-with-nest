@@ -44,58 +44,72 @@ export class DashboardService {
       throw new NotFoundException('User not found');
     }
 
-    const currentMonth = new Date();
-    const monthStart = startOfMonth(currentMonth);
-    const monthEnd = endOfMonth(currentMonth);
-
     const totalExpenses = await this.expenseRepository.count({
       where: { employeeId: userId },
     });
 
-    const currentMonthExpenses = await this.expenseRepository.count({
-      where: {
-        employeeId: userId,
-        expenseDate: Between(monthStart, monthEnd),
-      },
-    });
-
-    const pendingExpenses = await this.expenseRepository.count({
+    const pendingApproval = await this.expenseRepository.count({
       where: {
         employeeId: userId,
         status: In(['PENDING_MANAGER', 'PENDING_FINANCE']),
       },
     });
 
-    const approvedExpenses = await this.expenseRepository.count({
+    const approved = await this.expenseRepository.count({
       where: {
         employeeId: userId,
-        status: 'APPROVED',
+        status: 'APPROVED_MANAGER',
       },
     });
 
-    const reimbursedExpenses = await this.expenseRepository.count({
+    const rejected = await this.expenseRepository.count({
       where: {
         employeeId: userId,
-        status: 'REIMBURSED',
+        status: 'REJECTED',
       },
     });
 
-    const totalAmount = await this.expenseRepository
+    const totalClaimed = await this.expenseRepository
       .createQueryBuilder('expense')
       .select('SUM(expense.amount)', 'total')
       .where('expense.employeeId = :userId', { userId })
       .getRawOne();
 
-    const monthlyBreakdown = await this.getUserMonthlyBreakdown(userId, 6);
+    const totalReimbursed = await this.expenseRepository
+      .createQueryBuilder('expense')
+      .select('SUM(expense.amount)', 'total')
+      .where('expense.employeeId = :userId', { userId })
+      .andWhere('expense.status = :status', { status: 'REIMBURSED' })
+      .getRawOne();
+
+    const recentExpenses = await this.expenseRepository.find({
+      where: { employeeId: userId },
+      order: { createdAt: 'DESC' },
+      take: 5,
+      relations: ['employee'],
+    });
+
+    const recentExpensesFormatted = recentExpenses.map(expense => ({
+      _id: expense.id,
+      title: expense.title,
+      category: expense.category,
+      expenseDate:
+        expense.expenseDate instanceof Date
+          ? expense.expenseDate.toISOString().split('T')[0]
+          : new Date(expense.expenseDate).toISOString().split('T')[0],
+      amount: expense.amount,
+      status: expense.status,
+      expenseId: expense.expenseId || `EXP-${expense.id.slice(-8)}`,
+    }));
 
     return {
       totalExpenses,
-      currentMonthExpenses,
-      pendingExpenses,
-      approvedExpenses,
-      reimbursedExpenses,
-      totalAmount: parseFloat(totalAmount?.total || '0'),
-      monthlyBreakdown,
+      pendingApproval,
+      approved,
+      rejected,
+      totalClaimed: parseFloat(totalClaimed?.total || '0'),
+      totalReimbursed: parseFloat(totalReimbursed?.total || '0'),
+      recentExpenses: recentExpensesFormatted,
     };
   }
 
@@ -104,6 +118,10 @@ export class DashboardService {
     if (!manager) {
       throw new NotFoundException('Manager not found');
     }
+
+    const currentMonth = new Date();
+    const monthStart = startOfMonth(currentMonth);
+    const monthEnd = endOfMonth(currentMonth);
 
     const teamMembers = await this.userRepository.find({
       where: { reportingManagerId: managerId },
@@ -122,47 +140,83 @@ export class DashboardService {
       where: {
         managerId: managerId,
         status: 'APPROVED_MANAGER',
-        updatedAt: Between(startOfMonth(new Date()), endOfMonth(new Date())),
+        updatedAt: Between(monthStart, monthEnd),
       },
     });
 
-    const teamExpenses = await this.expenseRepository.count({
+    const rejectedThisMonth = await this.expenseRepository.count({
       where: {
-        employeeId: In(teamMemberIds),
+        managerId: managerId,
+        status: 'REJECTED',
+        updatedAt: Between(monthStart, monthEnd),
       },
     });
 
-    const totalTeamAmount = await this.expenseRepository
+    const totalPendingAmount = await this.expenseRepository
       .createQueryBuilder('expense')
       .select('SUM(expense.amount)', 'total')
-      .where('expense.employeeId IN (...teamMemberIds)', { teamMemberIds })
+      .where('expense.managerId = :managerId', { managerId })
+      .andWhere('expense.status = :status', { status: 'PENDING_MANAGER' })
       .getRawOne();
 
+    const teamSummary = await Promise.all(
+      teamMembers.map(async member => {
+        const totalExpenses = await this.expenseRepository.count({
+          where: { employeeId: member.id },
+        });
+
+        const pendingExpenses = await this.expenseRepository.count({
+          where: {
+            employeeId: member.id,
+            status: 'PENDING_MANAGER',
+          },
+        });
+
+        return {
+          _id: member.id,
+          fullName: member.fullName,
+          email: member.email,
+          department: member.department || 'N/A',
+          employeeId: member.employeeId || 'N/A',
+          totalExpenses,
+          pendingExpenses,
+        };
+      })
+    );
+
     return {
-      teamSize: teamMembers.length,
       pendingApprovals,
       approvedThisMonth,
-      teamExpenses,
-      totalTeamAmount: parseFloat(totalTeamAmount?.total || '0'),
-      teamMembers,
+      rejectedThisMonth,
+      totalPendingAmount: parseFloat(totalPendingAmount?.total || '0'),
+      teamSummary,
     };
   }
 
   async getFinanceStats() {
+    const currentMonth = new Date();
+    const monthStart = startOfMonth(currentMonth);
+    const monthEnd = endOfMonth(currentMonth);
+
     const pendingReimbursements = await this.expenseRepository.count({
       where: { status: 'PENDING_FINANCE' },
     });
 
-    const reimbursedThisMonth = await this.expenseRepository.count({
-      where: {
-        status: 'REIMBURSED',
-        updatedAt: Between(startOfMonth(new Date()), endOfMonth(new Date())),
-      },
-    });
+    const totalToReimburse = await this.expenseRepository
+      .createQueryBuilder('expense')
+      .select('SUM(expense.amount)', 'total')
+      .where('expense.status = :status', { status: 'PENDING_FINANCE' })
+      .getRawOne();
 
-    const totalReimbursed = await this.expenseRepository.count({
-      where: { status: 'REIMBURSED' },
-    });
+    const reimbursedThisMonth = await this.expenseRepository
+      .createQueryBuilder('expense')
+      .select('SUM(expense.amount)', 'total')
+      .where('expense.status = :status', { status: 'REIMBURSED' })
+      .andWhere('expense.updatedAt BETWEEN :start AND :end', {
+        start: monthStart,
+        end: monthEnd,
+      })
+      .getRawOne();
 
     const pendingAmount = await this.expenseRepository
       .createQueryBuilder('expense')
@@ -170,19 +224,58 @@ export class DashboardService {
       .where('expense.status = :status', { status: 'PENDING_FINANCE' })
       .getRawOne();
 
-    const totalReimbursedAmount = await this.expenseRepository
-      .createQueryBuilder('expense')
-      .select('SUM(expense.amount)', 'total')
-      .where('expense.status = :status', { status: 'REIMBURSED' })
-      .getRawOne();
+    const monthlyTrends = await this.getMonthlyTrends();
 
     return {
       pendingReimbursements,
-      reimbursedThisMonth,
-      totalReimbursed,
+      totalToReimburse: parseFloat(totalToReimburse?.total || '0'),
+      reimbursedThisMonth: parseFloat(reimbursedThisMonth?.total || '0'),
       pendingAmount: parseFloat(pendingAmount?.total || '0'),
-      totalReimbursedAmount: parseFloat(totalReimbursedAmount?.total || '0'),
+      monthlyTrends,
     };
+  }
+
+  private async getMonthlyTrends() {
+    const result = [];
+    const now = new Date();
+
+    for (let i = 5; i >= 0; i--) {
+      const date = subMonths(now, i);
+      const monthStart = startOfMonth(date);
+      const monthEnd = endOfMonth(date);
+      const monthKey = format(monthStart, 'yyyy-MM');
+
+      const totalAmountQuery = this.expenseRepository
+        .createQueryBuilder('expense')
+        .select('SUM(expense.amount)', 'totalAmount')
+        .addSelect('COUNT(expense.id)', 'count')
+        .where('expense.expenseDate BETWEEN :start AND :end', {
+          start: monthStart,
+          end: monthEnd,
+        });
+
+      const monthlyData = await totalAmountQuery.getRawOne();
+
+      const reimbursedQuery = this.expenseRepository
+        .createQueryBuilder('expense')
+        .select('SUM(expense.amount)', 'reimbursed')
+        .where('expense.expenseDate BETWEEN :start AND :end', {
+          start: monthStart,
+          end: monthEnd,
+        })
+        .andWhere('expense.status = :status', { status: 'REIMBURSED' });
+
+      const reimbursedData = await reimbursedQuery.getRawOne();
+
+      result.push({
+        month: monthKey,
+        totalAmount: parseFloat(monthlyData?.totalAmount || '0'),
+        count: parseInt(monthlyData?.count || '0'),
+        reimbursed: parseFloat(reimbursedData?.reimbursed || '0'),
+      });
+    }
+
+    return result;
   }
 
   private async getMonthlyStats() {

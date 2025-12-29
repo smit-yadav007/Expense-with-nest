@@ -1,7 +1,7 @@
 import { Component, signal, computed, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router, RouterModule } from '@angular/router';
-import { ExpenseService } from '../../../core/services/expense';
+import { DashboardService } from '../../../core/services/dashboard.service';
 
 interface DashboardData {
   pendingReimbursements: number;
@@ -35,7 +35,7 @@ export class FinanceDashboardComponent implements OnInit {
   monthlyTrends = computed(() => this.dashboardData()?.monthlyTrends || []);
 
   constructor(
-    private expenseService: ExpenseService,
+    private dashboardService: DashboardService,
     private router: Router,
   ) {}
 
@@ -45,7 +45,7 @@ export class FinanceDashboardComponent implements OnInit {
 
   fetchDashboardData() {
     this.loading.set(true);
-    this.expenseService.getFinanceDashboard().subscribe({
+    this.dashboardService.getFinanceDashboard().subscribe({
       next: (response) => {
         //console.log('Finance dashboard data:', response);
         this.dashboardData.set(response.data);

@@ -1,7 +1,7 @@
 import { Component, signal, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { ExpenseService } from '../../../core/services/expense';
+import { DashboardService } from '../../../core/services/dashboard.service';
 import { AuthService } from '../../../core/services/auth';
 
 interface DashboardStats {
@@ -42,7 +42,7 @@ export class Dashboard implements OnInit {
   currentDate = '';
 
   constructor(
-    private expenseService: ExpenseService,
+    private dashboardService: DashboardService,
     private authService: AuthService,
   ) {}
 
@@ -55,7 +55,7 @@ export class Dashboard implements OnInit {
     this.loading.set(true);
     this.error.set('');
 
-    this.expenseService.getManagerDashboard().subscribe({
+    this.dashboardService.getManagerDashboard().subscribe({
       next: (response) => {
         //console.log('Dashboard API response:', response);
         if (response.success && response.data) {

@@ -46,3 +46,16 @@
 [2025-12-29T07:51:53.171Z] ERROR: expense.expenseDate.toISOString is not a function
 [2025-12-29T07:51:58.654Z] ERROR: expense.expenseDate.toISOString is not a function
 [2025-12-29T07:54:46.315Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T09:16:17.693Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T09:16:43.912Z] ERROR: Unauthorized
+[2025-12-29T09:17:00.867Z] ERROR: Unauthorized
+[2025-12-29T09:18:12.652Z] ERROR: Unauthorized
+[2025-12-29T09:19:16.272Z] ERROR: expense.expenseDate.toISOString is not a function
+[2025-12-29T09:19:20.047Z] ERROR: expense.expenseDate.toISOString is not a function
+[2025-12-29T09:20:03.746Z] ERROR: expense.expenseDate.toISOString is not a function
+[2025-12-29T09:21:18.459Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T09:26:24.488Z] ERROR: Mail service connection failed: Invalid login: 535 5.7.0 The email limit is reached. Please upgrade your plan https://mailtrap.io/billing/plans/testing
+[2025-12-29T09:26:43.689Z] ERROR: Unauthorized
+[2025-12-29T09:26:55.322Z] ERROR: Unauthorized
+[2025-12-29T09:34:46.983Z] ERROR: Cannot GET /api/v1/admin/categories
+[2025-12-29T09:34:58.964Z] ERROR: Cannot GET /api/v1/admin/categories

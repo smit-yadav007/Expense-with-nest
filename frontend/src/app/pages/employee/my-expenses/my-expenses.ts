@@ -68,10 +68,10 @@ export class MyExpenses {
 
     this.expenseService.getMyExpenses(query).subscribe({
       next: (response: any) => {
-        //console.log('API Response:', response);
-        //console.log('Response data:', response.data);
+        console.log('API Response:', response);
+        console.log('Response data:', response.data);
         this.expenses.set(response.data?.expenses || []);
-        //console.log('Expenses after setting:', this.expenses());
+        console.log('Expenses after setting:', this.expenses());
         this.loading.set(false);
       },
       error: (error: any) => {

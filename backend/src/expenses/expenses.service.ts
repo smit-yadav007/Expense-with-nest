@@ -170,8 +170,59 @@ export class ExpensesService {
 
     const [expenses, total] = await queryBuilder.getManyAndCount();
 
+    // Format the expenses before returning
+    const formattedExpenses = expenses.map(expense => ({
+      ...expense,
+      expenseDate: expense.expenseDate
+        ? expense.expenseDate instanceof Date
+          ? expense.expenseDate.toISOString().split('T')[0]
+          : new Date(expense.expenseDate).toISOString().split('T')[0]
+        : null,
+      amount: parseFloat(expense.amount.toString()),
+      createdAt: expense.createdAt
+        ? expense.createdAt instanceof Date
+          ? expense.createdAt.toISOString()
+          : new Date(expense.createdAt).toISOString()
+        : null,
+      updatedAt: expense.updatedAt
+        ? expense.updatedAt instanceof Date
+          ? expense.updatedAt.toISOString()
+          : new Date(expense.updatedAt).toISOString()
+        : null,
+      employee: expense.employee
+        ? {
+            ...expense.employee,
+            createdAt: expense.employee.createdAt
+              ? expense.employee.createdAt instanceof Date
+                ? expense.employee.createdAt.toISOString()
+                : new Date(expense.employee.createdAt).toISOString()
+              : null,
+            updatedAt: expense.employee.updatedAt
+              ? expense.employee.updatedAt instanceof Date
+                ? expense.employee.updatedAt.toISOString()
+                : new Date(expense.employee.updatedAt).toISOString()
+              : null,
+          }
+        : null,
+      manager: expense.manager
+        ? {
+            ...expense.manager,
+            createdAt: expense.manager.createdAt
+              ? expense.manager.createdAt instanceof Date
+                ? expense.manager.createdAt.toISOString()
+                : new Date(expense.manager.createdAt).toISOString()
+              : null,
+            updatedAt: expense.manager.updatedAt
+              ? expense.manager.updatedAt instanceof Date
+                ? expense.manager.updatedAt.toISOString()
+                : new Date(expense.manager.updatedAt).toISOString()
+              : null,
+          }
+        : null,
+    }));
+
     return {
-      expenses,
+      expenses: formattedExpenses,
       pagination: {
         total,
         page,

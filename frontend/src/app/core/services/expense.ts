@@ -166,6 +166,6 @@ export class ExpenseService {
 
   getCategories(): Observable<any> {
     //console.log('Fetching categories');
-    return this.http.get(`${this.apiUrl}/admin/categories`);
+    return this.http.get(`${this.apiUrl}/categories`);
   }
 }
