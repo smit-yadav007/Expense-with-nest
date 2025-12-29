@@ -27,20 +27,10 @@ export class ExpensesService {
     userId: string,
     files?: Express.Multer.File[] | { [fieldname: string]: Express.Multer.File[] }
   ) {
-    console.log('Creating expense with data:', createExpenseDto);
-    console.log('User ID:', userId);
-
     const { title, category, amount, expenseDate, businessPurpose, status } = createExpenseDto;
 
     // Validate required fields
     if (!title || !category || !amount || !expenseDate || !businessPurpose) {
-      console.log('Missing fields validation failed:', {
-        title: !!title,
-        category: !!category,
-        amount: !!amount,
-        expenseDate: !!expenseDate,
-        businessPurpose: !!businessPurpose,
-      });
       throw new BadRequestException(
         'Missing required fields: title, category, amount, expenseDate, businessPurpose'
       );
@@ -61,12 +51,6 @@ export class ExpensesService {
       if (!employee) {
         throw new NotFoundException('Employee not found');
       }
-
-      console.log('Employee data:', {
-        id: employee.id,
-        reportingManagerId: employee.reportingManagerId,
-        reportingManager: employee.reportingManager,
-      });
 
       if (!employee.reportingManagerId) {
         throw new BadRequestException(
@@ -241,10 +225,69 @@ export class ExpensesService {
     // FINANCE and ADMIN are allowed
 
     return {
-      expense,
-      employee: expense.employee,
-      manager: expense.manager,
-      finance: expense.finance,
+      expense: {
+        ...expense,
+        createdAt: expense.createdAt
+          ? expense.createdAt instanceof Date
+            ? expense.createdAt.toISOString()
+            : new Date(expense.createdAt).toISOString()
+          : null,
+        updatedAt: expense.updatedAt
+          ? expense.updatedAt instanceof Date
+            ? expense.updatedAt.toISOString()
+            : new Date(expense.updatedAt).toISOString()
+          : null,
+        expenseDate: expense.expenseDate
+          ? expense.expenseDate instanceof Date
+            ? expense.expenseDate.toISOString().split('T')[0]
+            : new Date(expense.expenseDate).toISOString().split('T')[0]
+          : null,
+      },
+      employee: expense.employee
+        ? {
+            ...expense.employee,
+            createdAt: expense.employee.createdAt
+              ? expense.employee.createdAt instanceof Date
+                ? expense.employee.createdAt.toISOString()
+                : new Date(expense.employee.createdAt).toISOString()
+              : null,
+            updatedAt: expense.employee.updatedAt
+              ? expense.employee.updatedAt instanceof Date
+                ? expense.employee.updatedAt.toISOString()
+                : new Date(expense.employee.updatedAt).toISOString()
+              : null,
+          }
+        : null,
+      manager: expense.manager
+        ? {
+            ...expense.manager,
+            createdAt: expense.manager.createdAt
+              ? expense.manager.createdAt instanceof Date
+                ? expense.manager.createdAt.toISOString()
+                : new Date(expense.manager.createdAt).toISOString()
+              : null,
+            updatedAt: expense.manager.updatedAt
+              ? expense.manager.updatedAt instanceof Date
+                ? expense.manager.updatedAt.toISOString()
+                : new Date(expense.manager.updatedAt).toISOString()
+              : null,
+          }
+        : null,
+      finance: expense.finance
+        ? {
+            ...expense.finance,
+            createdAt: expense.finance.createdAt
+              ? expense.finance.createdAt instanceof Date
+                ? expense.finance.createdAt.toISOString()
+                : new Date(expense.finance.createdAt).toISOString()
+              : null,
+            updatedAt: expense.finance.updatedAt
+              ? expense.finance.updatedAt instanceof Date
+                ? expense.finance.updatedAt.toISOString()
+                : new Date(expense.finance.updatedAt).toISOString()
+              : null,
+          }
+        : null,
     };
   }
 

@@ -62,7 +62,7 @@ export class ExpenseDetailsComponent implements OnInit {
     const user = this.currentUser;
     // Normalize possible id shapes from backend or token payload
     const userId = user?._id || user?.id || user?.employeeId || null;
-    const employeeId = exp?.employeeId?._id || exp?.employeeId || null;
+    const employeeId = exp?.employee?._id || exp?.employeeId || null;
     const canEdit =
       exp?.status === 'DRAFT' &&
       user?.role === 'EMPLOYEE' &&
@@ -90,7 +90,7 @@ export class ExpenseDetailsComponent implements OnInit {
     const user = this.currentUser;
     // Normalize possible id shapes from backend or token payload
     const userId = user?._id || user?.id || user?.employeeId || null;
-    const employeeId = exp?.employeeId?._id || exp?.employeeId || null;
+    const employeeId = exp?.employee?._id || exp?.employeeId || null;
     const canEdit =
       exp?.status === 'CLARIFICATION_REQUESTED' &&
       user?.role === 'EMPLOYEE' &&
@@ -286,11 +286,11 @@ export class ExpenseDetailsComponent implements OnInit {
 
   getActorName(actorId: string): string {
     const exp = this.expense();
-    if (actorId === exp?.employeeId?._id) {
-      return exp?.employeeId?.fullName || 'Unknown Employee';
+    if (actorId === exp?.employee?._id) {
+      return exp?.employee?.fullName || 'Unknown Employee';
     }
-    if (actorId === exp?.managerId?._id) {
-      return exp?.managerId?.fullName || 'Unknown Manager';
+    if (actorId === exp?.manager?._id) {
+      return exp?.manager?.fullName || 'Unknown Manager';
     }
     return 'Unknown User';
   }
