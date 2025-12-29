@@ -174,13 +174,27 @@ export class AuthService {
   }
 
   async getProfile(userId: string) {
-    const user = await this.userRepository.findOne({ where: { id: userId } });
+    const user = await this.userRepository.findOne({
+      where: { id: userId },
+      relations: ['reportingManager'],
+    });
     if (!user) {
       throw new NotFoundException('User not found');
     }
 
     const { password, verificationToken, verificationTokenExpiry, id, ...userResponse } = user;
-    return { ...userResponse, _id: id };
+    return {
+      ...userResponse,
+      _id: id,
+      reportingManager: user.reportingManager
+        ? {
+            id: user.reportingManager.id,
+            fullName: user.reportingManager.fullName,
+            email: user.reportingManager.email,
+            role: user.reportingManager.role,
+          }
+        : null,
+    };
   }
 
   private generateJwt(user: User) {
