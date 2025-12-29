@@ -35,6 +35,9 @@ export class ExpensesController {
     @Request() req: ExpressRequest,
     @UploadedFiles() files?: Express.Multer.File[]
   ) {
+    console.log('Controller received DTO:', createExpenseDto);
+    console.log('Files received:', files);
+
     const userId = (req.user as any)?.id;
     if (!userId) {
       throw new Error('User ID not found in request');

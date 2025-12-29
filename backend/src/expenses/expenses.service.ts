@@ -27,10 +27,20 @@ export class ExpensesService {
     userId: string,
     files?: Express.Multer.File[] | { [fieldname: string]: Express.Multer.File[] }
   ) {
+    console.log('Creating expense with data:', createExpenseDto);
+    console.log('User ID:', userId);
+
     const { title, category, amount, expenseDate, businessPurpose, status } = createExpenseDto;
 
     // Validate required fields
     if (!title || !category || !amount || !expenseDate || !businessPurpose) {
+      console.log('Missing fields validation failed:', {
+        title: !!title,
+        category: !!category,
+        amount: !!amount,
+        expenseDate: !!expenseDate,
+        businessPurpose: !!businessPurpose,
+      });
       throw new BadRequestException(
         'Missing required fields: title, category, amount, expenseDate, businessPurpose'
       );
@@ -52,8 +62,16 @@ export class ExpensesService {
         throw new NotFoundException('Employee not found');
       }
 
-      if (!employee.reportingManager) {
-        throw new BadRequestException('Employee has no assigned manager');
+      console.log('Employee data:', {
+        id: employee.id,
+        reportingManagerId: employee.reportingManagerId,
+        reportingManager: employee.reportingManager,
+      });
+
+      if (!employee.reportingManagerId) {
+        throw new BadRequestException(
+          'Cannot submit expense: No reporting manager assigned. Please contact your administrator to assign a manager before submitting expenses.'
+        );
       }
 
       managerId = employee.reportingManager.id;

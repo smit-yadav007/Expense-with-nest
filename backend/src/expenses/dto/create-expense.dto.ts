@@ -30,6 +30,7 @@ export class CreateExpenseDto {
 
   @IsNumber()
   @Min(0, { message: 'Amount must be positive' })
+  @Type(() => Number)
   amount!: number;
 
   @IsString()
